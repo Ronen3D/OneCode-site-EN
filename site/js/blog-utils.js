@@ -6,6 +6,27 @@ var BlogUtils = {
     'September': 8, 'October': 9, 'November': 10, 'December': 11
   },
 
+  /* Press sources (TheMarker, Geektime...) and link status, set by useData() */
+  _sources: {},
+  _unavailable: {},
+
+  /* Call once with the loaded site-data.json before rendering */
+  useData: function (data) {
+    this._sources = (data && data.pressSources) || {};
+    return data;
+  },
+
+  esc: function (s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  },
+
+  /* Plain-text version of a title/excerpt for attributes (strips tags) */
+  plain: function (s) {
+    return this.esc(String(s == null ? '' : s).replace(/<[^>]*>/g, ' '));
+  },
+
   parseEnglishDate: function (dateStr) {
     var match = dateStr.match(/^(\w+)\s+(\d+),\s+(\d+)$/);
     if (!match) return new Date(0);
@@ -23,10 +44,65 @@ var BlogUtils = {
     });
   },
 
+  /* ----- Press helpers ----- */
+
+  pressSource: function (post) {
+    if (!post.press || !post.press.source) return null;
+    return this._sources[post.press.source] || null;
+  },
+
+  isVideo: function (post) {
+    return !!(post.video && post.video.youtubeId);
+  },
+
+  /* Source logo (or styled name when there is no logo file) */
+  sourceLogo: function (src, cls) {
+    if (!src) return '';
+    if (src.logo) {
+      return '<img class="' + (cls || 'press-logo') + (src.logoDark ? ' press-logo-dark' : '') + '" src="' + siteBase + src.logo + '" alt="' + this.esc(src.name) + '">';
+    }
+    return '<span class="' + (cls || 'press-logo') + ' press-logo-text">' + this.esc(src.name) + '</span>';
+  },
+
+  /* Overlays on a card image: source badge, Keren's portrait, video play button */
+  renderMediaDecor: function (post) {
+    var html = '';
+    var src = this.pressSource(post);
+    if (src && !this.isVideo(post)) {
+      html += '<span class="press-badge' + (src.logoDark ? ' press-badge-dark' : '') + '" title="Published in ' + this.esc(src.name) + '">' +
+        this.sourceLogo(src) + '</span>';
+    }
+    if (this.isVideo(post)) {
+      html += '<span class="video-play" aria-hidden="true"></span>';
+      if (post.video.duration) html += '<span class="video-duration">' + this.esc(post.video.duration) + '</span>';
+    }
+    if (post.portrait) {
+      html += '<span class="press-portrait"><img src="' + siteBase + post.portrait + '" alt="Keren Brown-Tsamir" loading="lazy"></span>';
+    }
+    return html;
+  },
+
+  /* Small line above the title: "In the press · TheMarker · Op-ed by ..." */
+  renderKicker: function (post) {
+    if (!post.press) return '';
+    var src = this.pressSource(post);
+    var label = this.isVideo(post) ? 'Video' : 'In the press';
+    var parts = [];
+    if (src && !this.isVideo(post)) parts.push('<strong>' + this.esc(src.name) + '</strong>');
+    if (post.press.kind) parts.push(this.esc(post.press.kind));
+    return '<div class="press-kicker"><span class="press-kicker-label' + (this.isVideo(post) ? ' is-video' : '') + '">' + label + '</span>' +
+      (parts.length ? '<span class="press-kicker-text">' + parts.join(' &middot; ') + '</span>' : '') + '</div>';
+  },
+
+  imageAlt: function (post) {
+    return this.plain(post.imageAlt || post.title);
+  },
+
   renderBlogCard: function (post) {
+    var url = siteBase + 'blog/' + post.slug + '/';
     if (post.archived) {
       return '<article class="blog-card blog-card-archived">' +
-        '<div class="blog-card-media"><img src="' + siteBase + post.imageUrl + '" alt="' + post.title + '" loading="lazy"></div>' +
+        '<div class="blog-card-media"><img src="' + siteBase + post.imageUrl + '" alt="' + this.imageAlt(post) + '" loading="lazy"></div>' +
         '<div class="blog-card-body">' +
         '<h2 class="blog-card-title">' + post.title + '</h2>' +
         '<div class="blog-card-excerpt">' + post.excerpt + '</div>' +
@@ -36,20 +112,39 @@ var BlogUtils = {
         '<span>' + post.author + '</span>' +
         '</div></div></article>';
     }
-    return '<article class="blog-card">' +
-      '<div class="blog-card-media"><a href="' + siteBase + 'blog/' + post.slug + '/"><img src="' + siteBase + post.imageUrl + '" alt="' + post.title + '" loading="lazy"></a></div>' +
+    var src = this.pressSource(post);
+    var meta = '<span>' + post.date + '</span><span class="meta-separator">&middot;</span>';
+    if (src) {
+      meta += '<span class="press-meta-source">' + (this.isVideo(post) ? 'Watch on ' : 'Published in ') + this.esc(src.name) + '</span>';
+    } else {
+      meta += '<a href="' + siteBase + 'author/onecode/">' + post.author + '</a>';
+    }
+    return '<article class="blog-card' + (post.press ? ' blog-card-press' : '') + '">' +
+      '<div class="blog-card-media"><a href="' + url + '" class="press-media">' +
+      '<img src="' + siteBase + post.imageUrl + '" alt="' + this.imageAlt(post) + '" loading="lazy">' +
+      this.renderMediaDecor(post) + '</a></div>' +
       '<div class="blog-card-body">' +
-      '<h2 class="blog-card-title"><a href="' + siteBase + 'blog/' + post.slug + '/">' + post.title + '</a></h2>' +
+      this.renderKicker(post) +
+      '<h2 class="blog-card-title"><a href="' + url + '">' + post.title + '</a></h2>' +
       '<div class="blog-card-excerpt">' + post.excerpt + '</div>' +
-      '<a href="' + siteBase + 'blog/' + post.slug + '/" class="blog-card-readmore">Read more &rarr;</a>' +
-      '<div class="blog-card-meta">' +
-      '<span>' + post.date + '</span>' +
-      '<span class="meta-separator">&middot;</span>' +
-      '<a href="' + siteBase + 'author/onecode/">' + post.author + '</a>' +
-      '</div></div></article>';
+      '<a href="' + url + '" class="blog-card-readmore">' + (this.isVideo(post) ? 'Watch the video &rarr;' : 'Read more &rarr;') + '</a>' +
+      '<div class="blog-card-meta">' + meta + '</div></div></article>';
+  },
+
+  /* Compact card used on the home page */
+  renderNewsCard: function (post) {
+    var url = siteBase + 'blog/' + post.slug + '/';
+    return '<article class="news-card' + (post.press ? ' news-card-press' : '') + '">' +
+      '<a href="' + url + '" class="news-card-media press-media">' +
+      '<img src="' + siteBase + post.imageUrl + '" alt="' + this.imageAlt(post) + '" loading="lazy">' +
+      this.renderMediaDecor(post) + '</a>' +
+      '<div class="news-card-body">' + this.renderKicker(post) +
+      '<h3 class="news-card-title"><a href="' + url + '">' + post.title + '</a></h3>' +
+      '<div class="news-card-date">' + post.date + '</div></div></article>';
   },
 
   renderSidebar: function (posts) {
+    var self = this;
     var recent = this.sortPostsByDate(posts.filter(function (p) { return !p.archived; })).slice(0, 5);
     var html = '<div class="sidebar">' +
       '<div class="search-widget">' +
@@ -60,12 +155,97 @@ var BlogUtils = {
       '<div><h3 class="widget-title">Recent Posts</h3>' +
       '<ul class="sidebar-posts">';
     recent.forEach(function (p) {
+      var src = self.pressSource(p);
       html += '<li>' +
         '<img class="sidebar-post-thumb" src="' + siteBase + p.imageUrl + '" alt="" loading="lazy">' +
-        '<a href="' + siteBase + 'blog/' + p.slug + '/">' + p.title + '</a>' +
+        '<a href="' + siteBase + 'blog/' + p.slug + '/">' + p.title +
+        (src ? '<small class="sidebar-post-source">' + (self.isVideo(p) ? 'Video' : self.esc(src.name)) + '</small>' : '') + '</a>' +
         '</li>';
     });
     html += '</ul></div></div>';
     return html;
+  },
+
+  /* ----- Original article availability (with fallback to OneCode's archived copy) ----- */
+
+  /*
+   * Resolves true if the original page answers, false if it does not.
+   * Browsers do not let a page read another site's response (CORS), so this
+   * detects a site that is down, blocked, or has removed the domain. Pages a
+   * newspaper deleted but still answers for are listed in data/press-status.json
+   * (generated by tools/press/check_press_links.py) and go straight to the archive.
+   */
+  checkOriginal: function (url, timeoutMs) {
+    return new Promise(function (resolve) {
+      var finished = false;
+      var ctrl = window.AbortController ? new AbortController() : null;
+      var timer = setTimeout(function () {
+        if (finished) return;
+        finished = true;
+        if (ctrl) ctrl.abort();
+        resolve(false);
+      }, timeoutMs || 6000);
+      try {
+        fetch(url, { mode: 'no-cors', cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer', signal: ctrl ? ctrl.signal : undefined })
+          .then(function () { if (!finished) { finished = true; clearTimeout(timer); resolve(true); } })
+          .catch(function () { if (!finished) { finished = true; clearTimeout(timer); resolve(false); } });
+      } catch (e) {
+        finished = true; clearTimeout(timer); resolve(false);
+      }
+    });
+  },
+
+  _statusPromise: null,
+
+  loadPressStatus: function () {
+    if (!this._statusPromise) {
+      this._statusPromise = fetch(siteBase + 'data/press-status.json', { cache: 'no-store' })
+        .then(function (r) { return r.ok ? r.json() : {}; })
+        .catch(function () { return {}; });
+    }
+    return this._statusPromise;
+  },
+
+  /*
+   * Click handler for "Read the full article": checks the original and opens it,
+   * or opens the archived copy on this site when the original is unavailable.
+   */
+  openPressArticle: function (event, post, link) {
+    if (!post.archiveUrl || !post.externalUrl) return; /* plain link */
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.button === 1) return; /* let the browser handle it */
+    event.preventDefault();
+    var self = this;
+    var archive = siteBase + post.archiveUrl;
+    var labelEl = link.querySelector('.press-cta-label') || link;
+    var originalLabel = labelEl.innerHTML;
+    link.classList.add('is-checking');
+    labelEl.textContent = 'Checking the original page…';
+
+    /* Open the tab now, while we still have the click (otherwise popup blockers stop it) */
+    var win = null;
+    try { win = window.open('', '_blank'); } catch (e) { win = null; }
+    if (win) {
+      try {
+        win.opener = null;
+        win.document.title = 'Opening the article…';
+        win.document.body.innerHTML = '<p style="font:16px/1.5 Arial,sans-serif;color:#555;padding:40px;text-align:center">Opening the article…</p>';
+      } catch (e) { /* ignore */ }
+    }
+
+    var go = function (dest, usedArchive) {
+      link.classList.remove('is-checking');
+      labelEl.innerHTML = originalLabel;
+      var note = document.getElementById('press-fallback-note');
+      if (note) note.hidden = !usedArchive;
+      if (win && !win.closed) { win.location.href = dest; } else { window.location.href = dest; }
+    };
+
+    this.loadPressStatus().then(function (status) {
+      var down = status && status.unavailable && status.unavailable.indexOf(post.slug) >= 0;
+      if (down) { go(archive, true); return; }
+      self.checkOriginal(post.externalUrl).then(function (ok) {
+        go(ok ? post.externalUrl : archive, !ok);
+      });
+    });
   }
 };

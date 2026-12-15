@@ -24,6 +24,7 @@
   <link rel="stylesheet" href="./css/services.css">
   <link rel="stylesheet" href="./css/carousel.css">
   <link rel="stylesheet" href="./css/home-blog-specs.css">
+  <link rel="stylesheet" href="./css/press.css">
 </head>
 <body>
 
@@ -55,8 +56,8 @@
 
 <main id="content">
 
-  <!-- Services Section -->
-  <section class="services-section">
+  <!-- 1. Intro + 2. technology logos -->
+  <section class="services-section home-intro">
     <div class="services-container">
       <h2 class="main-title">Leaders in App Development</h2>
       <h2 class="section-title">Mobile &bull; Web &bull; 3D</h2>
@@ -66,18 +67,25 @@
         <img src="./images/uploads/2013/08/webgl.jpg" alt="WebGL" class="tech-logo">
         <img src="./images/uploads/2021/11/three-js-logo.png" alt="Three.js" class="tech-logo">
       </div>
-
-      <div class="services-row" id="services-row">
-        <!-- Filled by JS from data -->
-      </div>
-
-      <div class="portfolio-row" id="portfolio-row">
-        <!-- Filled by JS from data -->
-      </div>
     </div>
   </section>
 
-  <!-- Clients Carousel -->
+  <!-- 3. News: press coverage and videos -->
+  <section class="home-news-section" aria-labelledby="home-news-heading">
+    <div class="home-news-inner">
+      <div class="section-heading-pattern">
+        <h2 class="section-heading-text" id="home-news-heading">Latest News</h2>
+        <span class="section-heading-line"><span></span></span>
+      </div>
+      <p class="home-news-intro">Keren Brown-Tsamir and OneCode in the press</p>
+      <div class="news-grid" id="recent-blog-grid">
+        <!-- Filled by JS from data -->
+      </div>
+      <a href="./blog/" class="blog-view-all">All News &rarr;</a>
+    </div>
+  </section>
+
+  <!-- 4. Clients -->
   <section class="carousel-section">
     <div class="carousel-container">
       <h2 class="carousel-heading">Our clients include entrepreneurs, software houses, ad agencies, and startups</h2>
@@ -92,26 +100,26 @@
     </div>
   </section>
 
-  <!-- Blog + Specializations -->
-  <section class="blog-specs-section">
-    <div class="blog-specs-inner">
-      <div class="blog-column">
-        <div class="section-heading-pattern">
-          <span class="section-heading-text">Latest News</span>
-          <span class="section-heading-line"><span></span></span>
-        </div>
-        <div class="recent-blog-grid" id="recent-blog-grid">
-          <!-- Filled by JS from data -->
-        </div>
-        <a href="./blog/" class="blog-view-all">All News &larr;</a>
+  <!-- 5. Technology: services, app types and specializations -->
+  <section class="services-section home-tech">
+    <div class="services-container">
+      <div class="services-row" id="services-row">
+        <!-- Filled by JS from data -->
       </div>
-      <div class="specs-column">
-        <div class="specs-header">
-          <h2 class="specs-heading">Specializations</h2>
-        </div>
-        <div class="specs-grid" id="specs-grid">
-          <!-- Filled by JS from data -->
-        </div>
+
+      <div class="portfolio-row" id="portfolio-row">
+        <!-- Filled by JS from data -->
+      </div>
+    </div>
+  </section>
+
+  <section class="home-specs-section">
+    <div class="home-specs-inner">
+      <div class="specs-header">
+        <h2 class="specs-heading">Specializations</h2>
+      </div>
+      <div class="specs-grid" id="specs-grid">
+        <!-- Filled by JS from data -->
       </div>
     </div>
   </section>

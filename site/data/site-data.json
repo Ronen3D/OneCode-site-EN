@@ -179,6 +179,75 @@
   ],
   "blogPosts": [
     {
+      "id": "26",
+      "slug": "keren-brown-tech-crisis-diversity",
+      "title": "Keren Brown-Tsamir in TheMarker: How Can Israel Limit the Damage of the Tech Crisis to Workforce Diversity?",
+      "excerpt": "The tech downturn hits juniors first — developers with little or no experience, and especially those from under-represented groups. In an op-ed for TheMarker, Keren Brown-Tsamir, a board member of the Tech-Career nonprofit, looks at what the crisis means for workforce diversity in Israeli tech, how Low Code can shorten the path for juniors, and why this is exactly the time to hire them.",
+      "date": "January 4, 2023",
+      "author": "ONECODE",
+      "categories": [
+        "News"
+      ],
+      "imageUrl": "images/blog/post26-tech-career.jpg",
+      "imageAlt": "Tech-Career students working together (image from the TheMarker article)",
+      "commentCount": 0,
+      "externalUrl": "https://www.themarker.com/labels/work2023/2023-01-04/ty-article-labels/00000185-7d7a-d9ca-adb5-fffb70ee0000",
+      "press": {
+        "source": "themarker",
+        "kind": "Op-ed by Keren Brown-Tsamir",
+        "language": "Hebrew"
+      },
+      "portrait": "images/press/portraits/keren-dots.jpg",
+      "archiveUrl": "press/keren-brown-tech-crisis-diversity/"
+    },
+    {
+      "id": "27",
+      "slug": "tech-career-diversity-panel",
+      "title": "Video: Keren Brown-Tsamir Moderates a Panel on Diversity in Tech at the Tech-Career Annual Conference",
+      "excerpt": "At the annual conference of Tech-Career — the nonprofit that trains young Ethiopian-Israelis for careers in high-tech — Keren Brown-Tsamir, a member of its board, moderated a panel on diversity, inclusion and equality in the tech industry. The event was held at Google for Startups together with Ibex Investors, with speakers from leading tech companies and Tech-Career graduates.",
+      "date": "December 22, 2022",
+      "author": "ONECODE",
+      "categories": [
+        "News"
+      ],
+      "imageUrl": "images/press/videos/tech-career-panel.jpg",
+      "imageAlt": "The Tech-Career conference panel on stage at Google for Startups",
+      "commentCount": 0,
+      "externalUrl": "https://www.youtube.com/watch?v=AQwKJAYIUxc",
+      "press": {
+        "source": "youtube",
+        "kind": "Panel moderated by Keren Brown-Tsamir"
+      },
+      "video": {
+        "youtubeId": "AQwKJAYIUxc",
+        "duration": "27:35"
+      }
+    },
+    {
+      "id": "28",
+      "slug": "new-era-ecommerce-video",
+      "title": "Video: A New Era in E-Commerce — a Talk by Keren Brown-Tsamir",
+      "excerpt": "Most online stores today look alike and feel like a sales warehouse. In this talk, Keren Brown-Tsamir, CEO of OneCode, offers a glimpse of the new era of e-commerce that the next generation of shoppers expects.",
+      "date": "August 25, 2015",
+      "author": "ONECODE",
+      "categories": [
+        "News"
+      ],
+      "imageUrl": "images/press/videos/new-era-ecommerce.jpg",
+      "imageAlt": "Keren Brown-Tsamir speaking at a podium",
+      "commentCount": 0,
+      "externalUrl": "https://www.youtube.com/watch?v=GdcudhDkHxg",
+      "press": {
+        "source": "youtube",
+        "kind": "Talk by Keren Brown-Tsamir",
+        "language": "Hebrew"
+      },
+      "video": {
+        "youtubeId": "GdcudhDkHxg",
+        "duration": "9:08"
+      }
+    },
+    {
       "id": "20",
       "slug": "keren-brown-innovation-crisis-reserves",
       "title": "Keren Brown-Tsamir on Innovation and Creativity in the Startup World: How Crises and Military Reserve Duty Spark Invention",
@@ -190,7 +259,15 @@
       ],
       "imageUrl": "images/blog/post20.webp",
       "commentCount": 0,
-      "externalUrl": "https://www.themarker.com/labels/innovation/2025-01-07/ty-article-labels/00000194-1c53-db03-a1f6-1c5b01a70000"
+      "externalUrl": "https://www.themarker.com/labels/innovation/2025-01-07/ty-article-labels/00000194-1c53-db03-a1f6-1c5b01a70000",
+      "press": {
+        "source": "themarker",
+        "kind": "Op-ed by Keren Brown-Tsamir",
+        "language": "Hebrew"
+      },
+      "portrait": "images/press/portraits/keren-pink.jpg",
+      "archiveUrl": "press/keren-brown-innovation-crisis-reserves/",
+      "imageAlt": "Image from the TheMarker article: a soldier saluting at a ceremony"
     },
     {
       "id": "21",
@@ -204,7 +281,13 @@
       ],
       "imageUrl": "images/blog/post21.webp",
       "commentCount": 0,
-      "externalUrl": "https://www.israelhayom.co.il/you-may-find-interesting/article/14596578"
+      "externalUrl": "https://www.israelhayom.co.il/you-may-find-interesting/article/14596578",
+      "press": {
+        "source": "israelhayom",
+        "kind": "Interview with Keren Brown-Tsamir",
+        "language": "Hebrew"
+      },
+      "archiveUrl": "press/keren-brown-work-smarter-israel-hayom/"
     },
     {
       "id": "22",
@@ -219,7 +302,13 @@
       ],
       "imageUrl": "images/blog/post22.jpg",
       "commentCount": 0,
-      "externalUrl": "https://www.startisrael.co.il/article/1943"
+      "externalUrl": "https://www.startisrael.co.il/article/1943",
+      "press": {
+        "source": "startisrael",
+        "kind": "Guest article by Ronen Tsamir, CTO",
+        "language": "Hebrew"
+      },
+      "archiveUrl": "press/point-cloud-3d-web-challenge/"
     },
     {
       "id": "23",
@@ -235,7 +324,14 @@
       "imageUrl": "images/blog/post23.webp",
       "imageCredit": "Photo credit: Whit Preston, Getty Images Israel",
       "commentCount": 0,
-      "externalUrl": "https://www.geektime.co.il/tips-for-mvp/"
+      "externalUrl": "https://www.geektime.co.il/tips-for-mvp/",
+      "press": {
+        "source": "geektime",
+        "kind": "Guest article by Keren Brown-Tsamir",
+        "language": "Hebrew"
+      },
+      "portrait": "images/press/portraits/keren-dots.jpg",
+      "archiveUrl": "press/mvp-holy-grail-tips/"
     },
     {
       "id": "24",
@@ -250,7 +346,13 @@
       ],
       "imageUrl": "images/blog/Article_1091_100320162202_1530653259.png",
       "commentCount": 0,
-      "externalUrl": "https://www.startisrael.co.il/article/1091/%22%D7%A8%D7%A2%D7%99%D7%95%D7%9F+%D7%98%D7%95%D7%91,+%D7%9B%D7%9B%D7%9C+%D7%A9%D7%99%D7%94%D7%99%D7%94,+%D7%95%D7%90%D7%A4%D7%99%D7%9C%D7%95+%D7%99%D7%99%D7%A9%D7%95%D7%9D+%D7%98%D7%95%D7%91+%D7%A9%D7%9C%D7%95+%D7%9C%D7%90+%D7%AA%D7%9E%D7%99%D7%93+%D7%9E%D7%A1%D7%A4%D7%99%D7%A7%D7%99%D7%9D.+%D7%99%D7%95%D7%A2%D7%A5+%D7%98%D7%95%D7%91+%D7%90%D7%95+%D7%A9%D7%95%D7%AA%D7%A3+%D7%A0%D7%9B%D7%95%D7%9F+%D7%99%D7%9B%D7%95%D7%9C%D7%99%D7%9D+%D7%9C%D7%94%D7%A9%D7%A4%D7%99%D7%A2+%D7%9E%D7%90%D7%95%D7%93+%D7%A2%D7%9C+%D7%94%D7%A6%D7%9C%D7%97%D7%AA+%D7%94%D7%9E%D7%99%D7%96%D7%9D%22+%D7%A7%D7%A8%D7%9F+%D7%96%D7%95%D7%95%D7%99%D7%AA+%D7%A2%D7%9D+%D7%A7%D7%A8%D7%9F+%D7%91%D7%A8%D7%90%D7%95%D7%9F+%D7%A6%D7%9E%D7%99%D7%A8"
+      "externalUrl": "https://www.startisrael.co.il/article/1091/%22%D7%A8%D7%A2%D7%99%D7%95%D7%9F+%D7%98%D7%95%D7%91,+%D7%9B%D7%9B%D7%9C+%D7%A9%D7%99%D7%94%D7%99%D7%94,+%D7%95%D7%90%D7%A4%D7%99%D7%9C%D7%95+%D7%99%D7%99%D7%A9%D7%95%D7%9D+%D7%98%D7%95%D7%91+%D7%A9%D7%9C%D7%95+%D7%9C%D7%90+%D7%AA%D7%9E%D7%99%D7%93+%D7%9E%D7%A1%D7%A4%D7%99%D7%A7%D7%99%D7%9D.+%D7%99%D7%95%D7%A2%D7%A5+%D7%98%D7%95%D7%91+%D7%90%D7%95+%D7%A9%D7%95%D7%AA%D7%A3+%D7%A0%D7%9B%D7%95%D7%9F+%D7%99%D7%9B%D7%95%D7%9C%D7%99%D7%9D+%D7%9C%D7%94%D7%A9%D7%A4%D7%99%D7%A2+%D7%9E%D7%90%D7%95%D7%93+%D7%A2%D7%9C+%D7%94%D7%A6%D7%9C%D7%97%D7%AA+%D7%94%D7%9E%D7%99%D7%96%D7%9D%22+%D7%A7%D7%A8%D7%9F+%D7%96%D7%95%D7%95%D7%99%D7%AA+%D7%A2%D7%9D+%D7%A7%D7%A8%D7%9F+%D7%91%D7%A8%D7%90%D7%95%D7%9F+%D7%A6%D7%9E%D7%99%D7%A8",
+      "press": {
+        "source": "startisrael",
+        "kind": "Interview with Keren Brown-Tsamir",
+        "language": "Hebrew"
+      },
+      "archiveUrl": "press/keren-zavit-keren-brown-startup-success/"
     },
     {
       "id": "25",
@@ -265,7 +367,13 @@
       ],
       "imageUrl": "images/blog/post25.webp",
       "commentCount": 0,
-      "externalUrl": "http://www.geektime.co.il/how-to-convert-flash-to-html5/"
+      "externalUrl": "https://www.geektime.co.il/how-to-convert-flash-to-html5/",
+      "press": {
+        "source": "geektime",
+        "kind": "Guest article by Ronen Tsamir, CTO",
+        "language": "Hebrew"
+      },
+      "archiveUrl": "press/flash-to-html5-how-to/"
     },
     {
       "id": "1",
@@ -277,8 +385,11 @@
       "categories": [
         "News"
       ],
-      "imageUrl": "images/blog/post1.jpg",
-      "commentCount": 0
+      "imageUrl": "images/blog/post1-portrait.jpg",
+      "commentCount": 0,
+      "press": {
+        "kind": "Interview with Keren Brown-Tsamir"
+      }
     },
     {
       "id": "2",
@@ -290,9 +401,17 @@
       "categories": [
         "News"
       ],
-      "imageUrl": "images/blog/post2.jpg",
+      "imageUrl": "images/blog/post2-vr.jpg",
       "commentCount": 0,
-      "externalUrl": "https://www.themarker.com/labels/women-in-business/2022-03-07/ty-article-labels/0000017f-f88a-d318-afff-fbeb24300000"
+      "externalUrl": "https://www.themarker.com/labels/women-in-business/2022-03-07/ty-article-labels/0000017f-f88a-d318-afff-fbeb24300000",
+      "press": {
+        "source": "themarker",
+        "kind": "Interview with Keren Brown-Tsamir",
+        "language": "Hebrew"
+      },
+      "portrait": "images/press/portraits/keren-vr.jpg",
+      "archiveUrl": "press/from-startups-to-women-in-tech/",
+      "imageAlt": "A woman exploring virtual reality with a VR headset (image from the TheMarker article)"
     },
     {
       "id": "3",
@@ -307,7 +426,13 @@
       ],
       "imageUrl": "images/blog/post3.jpg",
       "commentCount": 0,
-      "externalUrl": "https://www.themarker.com/labels/leaders21/2021-03-09/ty-article-labels/0000017f-f88f-d2d5-a9ff-f88f26ea0000"
+      "externalUrl": "https://www.themarker.com/labels/leaders21/2021-03-09/ty-article-labels/0000017f-f88f-d2d5-a9ff-f88f26ea0000",
+      "press": {
+        "source": "themarker",
+        "kind": "Profile in the Leaders 2021 special issue",
+        "language": "Hebrew"
+      },
+      "archiveUrl": "press/keren-demarker-powerful-women-2021/"
     },
     {
       "id": "4",
@@ -773,5 +898,37 @@
       "name": "Development Jobs",
       "slug": "dev-jobs"
     }
-  ]
+  ],
+  "pressSources": {
+    "themarker": {
+      "name": "TheMarker",
+      "logo": "images/press/logos/themarker.svg",
+      "url": "https://www.themarker.com/",
+      "about": "Israel's leading business daily, part of the Haaretz group"
+    },
+    "israelhayom": {
+      "name": "Israel Hayom",
+      "logo": null,
+      "url": "https://www.israelhayom.co.il/",
+      "about": "Israel's most widely read daily newspaper"
+    },
+    "geektime": {
+      "name": "Geektime",
+      "logo": "images/press/logos/geektime.svg",
+      "url": "https://www.geektime.co.il/",
+      "about": "Israel's leading tech and startup news site"
+    },
+    "startisrael": {
+      "name": "Start Israel",
+      "logo": "images/press/logos/startisrael.png",
+      "logoDark": true,
+      "url": "https://www.startisrael.co.il/",
+      "about": "Israeli startup and entrepreneurship magazine"
+    },
+    "youtube": {
+      "name": "YouTube",
+      "logo": "images/press/logos/youtube.svg",
+      "url": "https://www.youtube.com/"
+    }
+  }
 }

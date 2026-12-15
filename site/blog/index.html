@@ -20,6 +20,7 @@
   <link rel="stylesheet" href="../css/footer.css">
   <link rel="stylesheet" href="../css/page-hero.css">
   <link rel="stylesheet" href="../css/blog.css">
+  <link rel="stylesheet" href="../css/press.css">
 </head>
 <body>
 
@@ -88,6 +89,7 @@ document.addEventListener('DOMContentLoaded', function () {
   fetch(siteBase + 'data/site-data.json')
     .then(function (r) { return r.json(); })
     .then(function (data) {
+      BlogUtils.useData(data);
       var list = document.getElementById('blog-list');
       var sidebar = document.getElementById('blog-sidebar');
       var sorted = BlogUtils.sortPostsByDate(data.blogPosts);

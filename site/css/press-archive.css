@@ -1,0 +1,298 @@
+/* ===== Archived copies of press articles (site/press/<slug>/) ===== */
+@import url('https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800&family=Frank+Ruhl+Libre:wght@500;700&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --arch-accent: #a45c6a;
+  --arch-head-font: 'Heebo', Arial, sans-serif;
+  --arch-body-font: 'Heebo', Arial, sans-serif;
+}
+
+/* Per-source look, close to each newspaper's own design */
+.src-themarker { --arch-accent: #00884a; }
+.src-israelhayom { --arch-accent: #1b4f9c; --arch-head-font: 'Frank Ruhl Libre', 'Heebo', serif; }
+.src-geektime { --arch-accent: #7cc400; }
+.src-startisrael { --arch-accent: #6d4aff; }
+
+body.arch-page {
+  font-family: 'Heebo', Arial, sans-serif;
+  color: #222;
+  background: #f3f3f3;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; }
+
+/* Top bar */
+.arch-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 20px;
+  background: #fff;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.arch-bar-logo img { height: 28px; width: auto; }
+
+.arch-bar-back {
+  font-size: 14px;
+  color: #a45c6a;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.arch-bar-back:hover { text-decoration: underline; }
+
+/* Archive notice */
+.arch-notice {
+  background: #fff8e1;
+  border-bottom: 1px solid #f0dfa8;
+}
+
+.arch-notice-inner {
+  max-width: 940px;
+  margin: 0 auto;
+  padding: 12px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  font-size: 14px;
+  color: #5c4a10;
+}
+
+.arch-notice-inner p { flex: 1 1 420px; }
+
+.arch-notice-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 3px;
+  background: #5c4a10;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.arch-notice-link {
+  font-weight: 700;
+  color: #5c4a10;
+  white-space: nowrap;
+}
+
+/* Tabs */
+.arch-main {
+  max-width: 940px;
+  margin: 0 auto;
+  padding: 24px 20px 40px;
+}
+
+.arch-tabs {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.arch-tabs button {
+  font: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 8px 16px;
+  border: 1px solid #d5d5d5;
+  border-radius: 20px;
+  background: #fff;
+  color: #555;
+  cursor: pointer;
+}
+
+.arch-tabs button[aria-selected="true"] {
+  background: #333;
+  border-color: #333;
+  color: #fff;
+}
+
+/* Snapshot view */
+.arch-snapshot a { display: block; }
+
+.arch-snapshot img {
+  margin: 0 auto;
+  border: 1px solid #ddd;
+  background: #fff;
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.08);
+}
+
+.arch-snapshot-note {
+  margin-top: 8px;
+  font-size: 13px;
+  color: #888;
+  text-align: center;
+}
+
+/* Text version: newspaper-like article */
+.arch-text {
+  max-width: 740px;
+  margin: 0 auto;
+  padding: 28px 34px 34px;
+  background: #fff;
+  border-top: 5px solid var(--arch-accent);
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.06);
+  font-family: var(--arch-body-font);
+  text-align: right;
+}
+
+.arch-masthead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 14px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.arch-src-logo { height: 30px; width: auto; }
+
+.arch-src-logo.is-dark {
+  padding: 4px 8px;
+  border-radius: 4px;
+  background: #0f1628;
+  height: 38px;
+}
+
+.arch-src-text {
+  height: auto;
+  font-family: 'Frank Ruhl Libre', Georgia, serif;
+  font-weight: 700;
+  font-size: 24px;
+  color: var(--arch-accent);
+}
+
+.arch-masthead-date { font-size: 14px; color: #888; direction: ltr; }
+
+.arch-kicker {
+  color: var(--arch-accent);
+  font-weight: 700;
+  font-size: 15px;
+  margin-bottom: 4px;
+}
+
+.arch-text h1 {
+  font-family: var(--arch-head-font);
+  font-size: 34px;
+  line-height: 1.25;
+  font-weight: 800;
+  color: #111;
+  margin-bottom: 12px;
+}
+
+.arch-dek {
+  font-size: 19px;
+  line-height: 1.5;
+  color: #444;
+  margin-bottom: 22px;
+}
+
+.arch-body p {
+  font-size: 18px;
+  line-height: 1.75;
+  margin-bottom: 16px;
+  color: #222;
+}
+
+.arch-body h2 {
+  font-family: var(--arch-head-font);
+  font-size: 21px;
+  font-weight: 700;
+  color: #111;
+  margin: 26px 0 10px;
+}
+
+.arch-body .arch-li {
+  padding-right: 18px;
+  position: relative;
+}
+
+.arch-body .arch-li::before {
+  content: "•";
+  position: absolute;
+  right: 2px;
+  color: var(--arch-accent);
+}
+
+.arch-body .arch-credit {
+  font-size: 14px;
+  color: #777;
+}
+
+.arch-body blockquote {
+  margin: 20px 0;
+  padding: 4px 18px 4px 0;
+  border-right: 4px solid var(--arch-accent);
+  font-size: 20px;
+  font-weight: 500;
+  color: #333;
+}
+
+.arch-body figure { margin: 22px 0; }
+
+.arch-body figure img { margin: 0 auto; }
+
+.arch-body figcaption {
+  margin-top: 6px;
+  font-size: 13px;
+  color: #888;
+}
+
+.arch-source-line {
+  margin-top: 26px;
+  padding-top: 14px;
+  border-top: 1px solid #e8e8e8;
+  font-size: 13px;
+  color: #888;
+  word-break: break-all;
+}
+
+.arch-footer {
+  padding: 20px;
+  text-align: center;
+  font-size: 13px;
+  color: #888;
+}
+
+.arch-footer a { color: #a45c6a; }
+
+/* Archive index */
+.arch-list-page h1 { font-size: 28px; margin-bottom: 6px; }
+.arch-list-page > p { color: #666; margin-bottom: 18px; }
+.arch-list { list-style: none; }
+.arch-list li { margin-bottom: 10px; }
+.arch-list a {
+  display: block;
+  padding: 14px 16px;
+  background: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+.arch-list-src { font-weight: 700; color: #a45c6a; }
+.arch-list-date { color: #999; font-size: 13px; }
+.arch-list-title { display: block; margin-top: 2px; color: #222; }
+
+[hidden] { display: none !important; }
+
+@media (max-width: 700px) {
+  .arch-bar { padding: 8px 14px; }
+  .arch-bar-logo img { height: 22px; }
+  .arch-bar-back { font-size: 13px; }
+  .arch-main { padding: 16px 12px 30px; }
+  .arch-text { padding: 20px 16px 24px; }
+  .arch-text h1 { font-size: 26px; }
+  .arch-dek { font-size: 17px; }
+  .arch-body p { font-size: 17px; }
+}

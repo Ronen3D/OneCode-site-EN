@@ -2,11 +2,12 @@ document.addEventListener('DOMContentLoaded', function () {
   fetch(siteBase + 'data/site-data.json')
     .then(function (res) { return res.json(); })
     .then(function (data) {
+      BlogUtils.useData(data);
       renderServices(data.services);
       renderPortfolioCategories(data.portfolioCategories);
       renderClients(data.clients);
       var sortedPosts = BlogUtils.sortPostsByDate(data.blogPosts.filter(function (p) { return !p.archived; }));
-      renderRecentBlog(sortedPosts.slice(0, 4));
+      renderRecentBlog(sortedPosts.slice(0, 6));
       renderSpecializations(data.specializations);
     });
 
@@ -66,16 +67,7 @@ document.addEventListener('DOMContentLoaded', function () {
     var container = document.getElementById('recent-blog-grid');
     if (!container) return;
     var html = '';
-    posts.forEach(function (p) {
-      html += '<div class="recent-blog-item">' +
-        '<a href="' + siteBase + 'blog/' + p.slug + '/" class="recent-blog-image-wrap">' +
-        '<img src="' + siteBase + p.imageUrl + '" alt="' + p.title + '" loading="lazy">' +
-        '<div class="recent-blog-overlay"><span>Read more</span></div>' +
-        '</a>' +
-        '<h3 class="recent-blog-title"><a href="' + siteBase + 'blog/' + p.slug + '/">' + p.title + '</a></h3>' +
-        '<div class="recent-blog-meta">' + p.date + '</div>' +
-        '</div>';
-    });
+    posts.forEach(function (p) { html += BlogUtils.renderNewsCard(p); });
     container.innerHTML = html;
   }
 
