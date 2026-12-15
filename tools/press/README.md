@@ -22,8 +22,9 @@ They are development tools: nothing here is uploaded to the website.
 3. Run steps 1-4 above, then add the post URL to `site/sitemap.xml`.
 
 Some sites (for example Israel Hayom) block automated capture. For those, save the article from a
-normal browser (Save page as, or Print to PDF) into `press-archive/<slug>/` and write `article.json`
-by hand. See `press-archive/keren-brown-work-smarter-israel-hayom/` for the format.
+normal browser (Save page as > Webpage, Single File) into `press-archive/<slug>/`, render the saved copy
+locally for `snapshot.webp`, and write `article.json` by hand.
+See `press-archive/keren-brown-work-smarter-israel-hayom/` for the format.
 
 ## How "Read the full article" decides where to go
 

@@ -26,9 +26,17 @@
 </div>
 
 <main class="arch-main">
-  
-  
-  <article class="arch-view arch-text" id="view-text" lang="he" dir="rtl" role="tabpanel">
+  <div class="arch-tabs" role="tablist" aria-label="How to view the article">
+    <button type="button" role="tab" id="tab-snapshot" aria-controls="view-snapshot" aria-selected="true">Original layout</button>
+    <button type="button" role="tab" id="tab-text" aria-controls="view-text" aria-selected="false">Text version</button>
+  </div>
+  <section class="arch-view arch-snapshot" id="view-snapshot" role="tabpanel" aria-labelledby="tab-snapshot">
+    <a href="snapshot.webp" target="_blank" rel="noopener" title="Open the full-size image">
+      <img src="snapshot.webp" alt="Snapshot of the article page as published in Israel Hayom">
+    </a>
+    <p class="arch-snapshot-note">Snapshot of the original page, captured 2026-12-15. Tap the image to open it full size.</p>
+  </section>
+  <article class="arch-view arch-text" id="view-text" lang="he" dir="rtl" role="tabpanel" hidden>
     <div class="arch-masthead"><span class="arch-src-logo arch-src-text">Israel Hayom</span><span class="arch-masthead-date">11.9.2023</span></div>
     <p class="arch-kicker">AI ועולם העבודה החדש</p>
     <h1>“לעבוד חכם יותר, לא קשה יותר”</h1>
