@@ -72,7 +72,8 @@ var BlogUtils = {
   renderMediaDecor: function (post) {
     var html = '';
     var src = this.pressSource(post);
-    if (src && !this.isVideo(post)) {
+    /* no badge when the cover image already shows the source's logo */
+    if (src && !this.isVideo(post) && !post.coverShowsSource) {
       html += '<span class="press-badge' + (src.logoDark ? ' press-badge-dark' : '') + '" title="Published in ' + this.esc(src.name) + '">' +
         this.sourceLogo(src) + '</span>';
     }

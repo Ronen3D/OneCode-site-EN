@@ -34,7 +34,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 32px;
+  gap: 28px;
   margin-bottom: 20px;
 }
 
@@ -42,12 +42,12 @@
   width: auto;
   height: auto;
   object-fit: contain;
-  max-height: 44px;
+  max-height: 34px;
 }
 
 .tech-logo-ai {
-  width: 46px;
-  height: 46px;
+  width: 36px;
+  height: 36px;
   max-height: none;
 }
 
