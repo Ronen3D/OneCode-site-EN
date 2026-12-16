@@ -262,7 +262,7 @@
       "categories": [
         "News"
       ],
-      "imageUrl": "images/blog/post20.webp",
+      "imageUrl": "images/blog/post20-cover.jpg",
       "commentCount": 0,
       "externalUrl": "https://www.themarker.com/labels/innovation/2025-01-07/ty-article-labels/00000194-1c53-db03-a1f6-1c5b01a70000",
       "press": {
@@ -270,9 +270,9 @@
         "kind": "Op-ed by Keren Brown-Tsamir",
         "language": "Hebrew"
       },
-      "portrait": "images/press/portraits/keren-pink.jpg",
       "archiveUrl": "press/keren-brown-innovation-crisis-reserves/",
-      "imageAlt": "Image from the TheMarker article: a soldier saluting at a ceremony"
+      "imageAlt": "Keren Brown-Tsamir next to the headline of her op-ed in TheMarker",
+      "imageCredit": "Headline from the op-ed in TheMarker Labels"
     },
     {
       "id": "21",
