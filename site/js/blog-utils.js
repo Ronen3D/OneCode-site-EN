@@ -12,7 +12,10 @@ var BlogUtils = {
 
   /* Call once with the loaded site-data.json before rendering */
   useData: function (data) {
+    var self = this;
     this._sources = (data && data.pressSources) || {};
+    this._posts = {};
+    ((data && data.blogPosts) || []).forEach(function (p) { self._posts[p.slug] = p; });
     /* Old posts without a page ("archived") stay in the data file but are not listed */
     if (data && data.blogPosts) {
       data.blogPosts = data.blogPosts.filter(function (p) { return !p.archived; });
@@ -99,6 +102,21 @@ var BlogUtils = {
       (parts.length ? '<span class="press-kicker-text">' + parts.join(' &middot; ') + '</span>' : '') + '</div>';
   },
 
+  /* Press articles open the article itself (original site, or our archived copy if it is down),
+     skipping the summary page on this site. Videos and OneCode's own posts keep their page. */
+  opensDirectly: function (post) {
+    return !!(post.press && post.externalUrl && post.archiveUrl && !this.isVideo(post));
+  },
+
+  /* href and attributes for a link to a post */
+  linkAttrs: function (post, cls) {
+    var c = cls ? ' class="' + cls + '"' : '';
+    if (this.opensDirectly(post)) {
+      return 'href="' + this.esc(post.externalUrl) + '"' + c + ' target="_blank" rel="noopener noreferrer" data-press-slug="' + this.esc(post.slug) + '"';
+    }
+    return 'href="' + siteBase + 'blog/' + post.slug + '/"' + c;
+  },
+
   imageAlt: function (post) {
     return this.plain(post.imageAlt || post.title);
   },
@@ -125,26 +143,25 @@ var BlogUtils = {
       meta += '<a href="' + siteBase + 'author/onecode/">' + post.author + '</a>';
     }
     return '<article class="blog-card' + (post.press ? ' blog-card-press' : '') + '">' +
-      '<div class="blog-card-media"><a href="' + url + '" class="press-media">' +
+      '<div class="blog-card-media"><a ' + this.linkAttrs(post, 'press-media') + '>' +
       '<img src="' + siteBase + post.imageUrl + '" alt="' + this.imageAlt(post) + '" loading="lazy">' +
       this.renderMediaDecor(post) + '</a></div>' +
       '<div class="blog-card-body">' +
       this.renderKicker(post) +
-      '<h2 class="blog-card-title"><a href="' + url + '">' + post.title + '</a></h2>' +
+      '<h2 class="blog-card-title"><a ' + this.linkAttrs(post) + '>' + post.title + '</a></h2>' +
       '<div class="blog-card-excerpt">' + post.excerpt + '</div>' +
-      '<a href="' + url + '" class="blog-card-readmore">' + (this.isVideo(post) ? 'Watch the video &rarr;' : 'Read more &rarr;') + '</a>' +
+      '<a ' + this.linkAttrs(post, 'blog-card-readmore') + '>' + (this.isVideo(post) ? 'Watch the video &rarr;' : this.opensDirectly(post) ? 'Read the article &#8599;' : 'Read more &rarr;') + '</a>' +
       '<div class="blog-card-meta">' + meta + '</div></div></article>';
   },
 
   /* Compact card used on the home page */
   renderNewsCard: function (post) {
-    var url = siteBase + 'blog/' + post.slug + '/';
     return '<article class="news-card' + (post.press ? ' news-card-press' : '') + '">' +
-      '<a href="' + url + '" class="news-card-media press-media">' +
+      '<a ' + this.linkAttrs(post, 'news-card-media press-media') + '>' +
       '<img src="' + siteBase + post.imageUrl + '" alt="' + this.imageAlt(post) + '" loading="lazy">' +
       this.renderMediaDecor(post) + '</a>' +
       '<div class="news-card-body">' + this.renderKicker(post) +
-      '<h3 class="news-card-title"><a href="' + url + '">' + post.title + '</a></h3>' +
+      '<h3 class="news-card-title"><a ' + this.linkAttrs(post) + '>' + post.title + '</a></h3>' +
       '<div class="news-card-date">' + post.date + '</div></div></article>';
   },
 
@@ -166,7 +183,7 @@ var BlogUtils = {
       var src = self.pressSource(p);
       html += '<li>' +
         '<img class="sidebar-post-thumb" src="' + siteBase + p.imageUrl + '" alt="" loading="lazy">' +
-        '<a href="' + siteBase + 'blog/' + p.slug + '/">' + p.title +
+        '<a ' + self.linkAttrs(p) + '>' + p.title +
         (src ? '<small class="sidebar-post-source">' + (self.isVideo(p) ? 'Video' : self.esc(src.name)) + '</small>' : '') + '</a>' +
         '</li>';
     });
@@ -224,10 +241,12 @@ var BlogUtils = {
     event.preventDefault();
     var self = this;
     var archive = siteBase + post.archiveUrl;
-    var labelEl = link.querySelector('.press-cta-label') || link;
-    var originalLabel = labelEl.innerHTML;
+    /* Only the big "Read the full article" button shows a text while checking;
+       card links (image, title) just get the busy cursor. */
+    var labelEl = link.querySelector('.press-cta-label');
+    var originalLabel = labelEl ? labelEl.innerHTML : '';
     link.classList.add('is-checking');
-    labelEl.textContent = 'Checking the original page…';
+    if (labelEl) labelEl.textContent = 'Checking the original page…';
 
     /* Open the tab now, while we still have the click (otherwise popup blockers stop it) */
     var win = null;
@@ -242,7 +261,7 @@ var BlogUtils = {
 
     var go = function (dest, usedArchive) {
       link.classList.remove('is-checking');
-      labelEl.innerHTML = originalLabel;
+      if (labelEl) labelEl.innerHTML = originalLabel;
       var note = document.getElementById('press-fallback-note');
       if (note) note.hidden = !usedArchive;
       if (win && !win.closed) { win.location.href = dest; } else { window.location.href = dest; }
@@ -305,6 +324,14 @@ document.addEventListener('click', function (e) {
   var input = document.getElementById('news-search');
   if (input) input.value = '';
   BlogUtils.filterCards('');
+});
+
+/* Card links to press articles: check the original and fall back to the archived copy */
+document.addEventListener('click', function (e) {
+  var a = e.target.closest ? e.target.closest('a[data-press-slug]') : null;
+  if (!a || !BlogUtils._posts) return;
+  var post = BlogUtils._posts[a.getAttribute('data-press-slug')];
+  if (post) BlogUtils.openPressArticle(e, post, a);
 });
 
 /* Apply ?q= once the list has been rendered */

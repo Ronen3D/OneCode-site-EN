@@ -154,10 +154,10 @@ document.addEventListener('DOMContentLoaded', function () {
         var relHtml = '<h3 class="related-posts-title">' + (post.press ? 'More in the press' : 'Related Articles') + '</h3><div class="related-posts-grid">';
         related.forEach(function (r) {
           relHtml += '<div class="related-post-card">' +
-            '<a href="' + siteBase + 'blog/' + r.slug + '/" class="press-media press-media-small"><img src="' + siteBase + r.imageUrl + '" alt="' + BlogUtils.imageAlt(r) + '" loading="lazy">' +
+            '<a ' + BlogUtils.linkAttrs(r, 'press-media press-media-small') + '><img src="' + siteBase + r.imageUrl + '" alt="' + BlogUtils.imageAlt(r) + '" loading="lazy">' +
             BlogUtils.renderMediaDecor(r) + '</a>' +
             '<div class="related-post-card-body">' +
-            '<h4><a href="' + siteBase + 'blog/' + r.slug + '/">' + r.title + '</a></h4>' +
+            '<h4><a ' + BlogUtils.linkAttrs(r) + '>' + r.title + '</a></h4>' +
             '<div class="related-post-date">' + r.date + '</div>' +
             '</div></div>';
         });

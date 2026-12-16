@@ -531,3 +531,8 @@
     text-align: center;
   }
 }
+
+/* Card links to press articles while the original is being checked */
+a.is-checking {
+  cursor: progress;
+}
