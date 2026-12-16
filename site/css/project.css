@@ -39,3 +39,17 @@
   .project-image-col { flex: none; width: 100%; }
   .project-related-grid { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* Extra images, project details and call to action */
+.project-gallery-image { margin-top: 12px; }
+.project-text-col p { margin-bottom: 14px; font-size: 0.95rem; }
+.project-details { margin: 6px 0 18px; }
+.project-details h2 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.5px; color: #999; margin-bottom: 6px; }
+.project-details ul { list-style: none; padding: 0; }
+.project-details li { padding: 4px 0 4px 16px; position: relative; font-size: 0.9rem; color: #555; }
+.project-details li::before { content: "•"; position: absolute; left: 2px; color: var(--color-accent); }
+.project-cta { background: #f6f1f2; border-radius: 6px; padding: 14px 16px; }
+.project-cta p { margin: 0 0 8px; font-weight: 700; color: #333; font-size: 0.95rem; }
+.project-cta-btn { display: inline-block; background: var(--color-accent); color: #fff; padding: 8px 18px; border-radius: 4px; font-weight: 700; font-size: 0.9rem; }
+.project-cta-btn:hover { background: var(--color-accent-hover); }
+.related-card-title { font-family: var(--font-heading); }

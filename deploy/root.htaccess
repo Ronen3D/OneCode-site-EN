@@ -11,3 +11,6 @@ RewriteRule ^demos/site(?:/(.*))?$ /site-HE/$1 [R=301,L,NE]
 
 # Lower-case variant of the Hebrew path
 RewriteRule ^site-he(?:/(.*))?$ /site-HE/$1 [R=301,L,NE]
+
+# Missing addresses show the English "page not found" page
+ErrorDocument 404 /404.html

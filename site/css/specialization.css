@@ -439,3 +439,20 @@
   margin-bottom: 18px;
   display: block;
 }
+
+/* ===== Specializations hub (specializations/index.html) ===== */
+.spec-hub { max-width: 1020px; margin: 0 auto; padding: 30px 20px 50px; }
+.spec-hub-intro { font-size: 17px; color: #666; margin-bottom: 26px; max-width: 760px; }
+.spec-hub-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.spec-hub-card { display: flex; flex-direction: column; background: #fff; border-radius: 8px; overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08); transition: transform 0.25s ease, box-shadow 0.25s ease; }
+.spec-hub-card:hover { transform: translateY(-3px); box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12); }
+.spec-hub-card img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; background: #f4f4f4; }
+.spec-hub-body { display: flex; flex-direction: column; gap: 6px; padding: 16px 18px 18px; flex: 1; }
+.spec-hub-title { font-family: var(--font-heading); font-weight: 700; font-size: 18px; color: var(--color-heading); }
+.spec-hub-text { font-size: 14px; color: #777; line-height: 1.55; flex: 1; }
+.spec-hub-more { font-size: 14px; font-weight: 700; color: var(--color-accent); margin-top: 6px; }
+@media (max-width: 900px) { .spec-hub-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .spec-hub-grid { grid-template-columns: 1fr; } }
+.spec-bullets-intro { max-width: var(--max-width); margin: 0 auto 10px; padding: 0 20px; font-weight: 700; color: #444; }
+.spec-hub-card img.spec-hub-contain { object-fit: contain; padding: 0 8px; background: #fff; }

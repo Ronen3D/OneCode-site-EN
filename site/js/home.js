@@ -18,7 +18,7 @@ document.addEventListener('DOMContentLoaded', function () {
     services.forEach(function (s) {
       var extra = '';
       if (s.id === '3') {
-        extra = ' <a href="' + siteBase + 'portfolio/" class="read-more-link">Read more about One Vision</a>';
+        extra = ' <a href="' + siteBase + 'solutions/one-vision/" class="read-more-link">Read more about One Vision</a>';
       }
       var iconHtml = s.iconImage
         ? '<img src="' + siteBase + s.iconImage + '" alt="' + s.title + '" class="service-icon-img">'
@@ -38,10 +38,10 @@ document.addEventListener('DOMContentLoaded', function () {
     var html = '';
     cats.forEach(function (cat) {
       html += '<div class="portfolio-card">' +
-        '<a href="' + siteBase + 'portfolio/" class="portfolio-image-link">' +
+        '<a href="' + siteBase + (cat.link || 'portfolio/') + '" class="portfolio-image-link">' +
         '<img src="' + siteBase + cat.imageUrl + '" alt="' + cat.title + '" class="portfolio-image">' +
         '</a>' +
-        '<h3 class="portfolio-title"><a href="' + siteBase + 'portfolio/" class="portfolio-title-link">' + cat.title + '</a></h3>' +
+        '<h3 class="portfolio-title"><a href="' + siteBase + (cat.link || 'portfolio/') + '" class="portfolio-title-link">' + cat.title + '</a></h3>' +
         '<p class="portfolio-desc">' + cat.description + '</p>' +
         '</div>';
     });

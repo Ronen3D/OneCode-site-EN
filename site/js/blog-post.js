@@ -135,23 +135,21 @@ document.addEventListener('DOMContentLoaded', function () {
         }
       }
 
-      /* Comments (not shown for press items and videos) */
+      /* No comment system on this site: remove the old placeholder */
       var commentsEl = document.getElementById('post-comments');
-      if (post.press) {
-        commentsEl.parentNode.removeChild(commentsEl);
-      } else {
-        commentsEl.innerHTML =
-          '<h2>Comments (' + post.commentCount + ')</h2>' +
-          '<h3 id="respond">Leave a Comment</h3>';
-      }
+      if (commentsEl) commentsEl.parentNode.removeChild(commentsEl);
 
       /* Related posts */
       var relatedEl = document.getElementById('related-posts');
       if (relatedEl) {
         var pool = BlogUtils.sortPostsByDate(data.blogPosts.filter(function (p) { return !p.archived && p.slug !== post.slug; }));
-        var related = pool.filter(function (p) {
-          return post.press ? !!p.press : p.categories.some(function (c) { return post.categories.indexOf(c) >= 0; });
-        }).slice(0, 3);
+        /* press items -> other press items; OneCode's own articles -> other own articles */
+        var sameKind = pool.filter(function (p) { return !!p.press === !!post.press; });
+        var related = sameKind.filter(function (p) {
+          return post.press || p.categories.some(function (c) { return post.categories.indexOf(c) >= 0; });
+        });
+        if (related.length < 3) related = related.concat(sameKind.filter(function (p) { return related.indexOf(p) < 0; }));
+        related = related.slice(0, 3);
         if (related.length === 0) related = pool.slice(0, 3);
         var relHtml = '<h3 class="related-posts-title">' + (post.press ? 'More in the press' : 'Related Articles') + '</h3><div class="related-posts-grid">';
         related.forEach(function (r) {

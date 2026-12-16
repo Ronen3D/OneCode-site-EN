@@ -52,5 +52,6 @@ document.addEventListener('DOMContentLoaded', function () {
 
       var sidebar = document.getElementById('blog-sidebar');
       if (sidebar) sidebar.innerHTML = BlogUtils.renderSidebar(data.blogPosts);
+      BlogUtils.applyQueryFromUrl();
     });
 });

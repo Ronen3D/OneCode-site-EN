@@ -13,6 +13,10 @@ var BlogUtils = {
   /* Call once with the loaded site-data.json before rendering */
   useData: function (data) {
     this._sources = (data && data.pressSources) || {};
+    /* Old posts without a page ("archived") stay in the data file but are not listed */
+    if (data && data.blogPosts) {
+      data.blogPosts = data.blogPosts.filter(function (p) { return !p.archived; });
+    }
     return data;
   },
 
@@ -147,11 +151,14 @@ var BlogUtils = {
     var self = this;
     var recent = this.sortPostsByDate(posts.filter(function (p) { return !p.archived; })).slice(0, 5);
     var html = '<div class="sidebar">' +
-      '<div class="search-widget">' +
-      '<h3 class="widget-title">Search</h3>' +
-      '<input type="text" placeholder="Search...">' +
-      '<button type="button">🔍</button>' +
-      '</div>' +
+      '<form class="search-widget" role="search" action="' + siteBase + 'blog/" method="get">' +
+      '<h3 class="widget-title"><label for="news-search">Search</label></h3>' +
+      '<div class="search-field">' +
+      '<input type="search" id="news-search" name="q" placeholder="Search news..." autocomplete="off">' +
+      '<button type="submit" aria-label="Search">' +
+      '<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>' +
+      '</button></div>' +
+      '</form>' +
       '<div><h3 class="widget-title">Recent Posts</h3>' +
       '<ul class="sidebar-posts">';
     recent.forEach(function (p) {
@@ -249,3 +256,63 @@ var BlogUtils = {
     });
   }
 };
+
+/*
+ * News search: filters the post cards on list pages (news, category, author).
+ * On other pages the form opens the News page with ?q=..., which applies the filter there.
+ */
+BlogUtils.filterCards = function (query) {
+  var list = document.querySelector('#blog-list, #category-list, #author-list');
+  if (!list) return false;
+  var words = String(query || '').toLowerCase().split(/\s+/).filter(Boolean);
+  var shown = 0;
+  list.querySelectorAll('.blog-card').forEach(function (card) {
+    var text = card.textContent.toLowerCase();
+    var match = words.every(function (w) { return text.indexOf(w) >= 0; });
+    card.hidden = !match;
+    if (match) shown++;
+  });
+  var note = document.getElementById('search-status');
+  if (!note) {
+    note = document.createElement('p');
+    note.id = 'search-status';
+    note.className = 'search-status';
+    note.setAttribute('role', 'status');
+    list.parentNode.insertBefore(note, list);
+  }
+  if (!words.length) { note.hidden = true; return true; }
+  note.hidden = false;
+  note.innerHTML = shown
+    ? shown + (shown === 1 ? ' result' : ' results') + ' for &ldquo;' + BlogUtils.esc(query) + '&rdquo; <button type="button" class="search-clear">Show all news</button>'
+    : 'No news matches &ldquo;' + BlogUtils.esc(query) + '&rdquo;. <button type="button" class="search-clear">Show all news</button>';
+  return true;
+};
+
+document.addEventListener('submit', function (e) {
+  var form = e.target;
+  if (!form.classList || !form.classList.contains('search-widget')) return;
+  var q = form.querySelector('input[name="q"]').value.trim();
+  if (BlogUtils.filterCards(q)) e.preventDefault();
+});
+
+document.addEventListener('input', function (e) {
+  if (e.target && e.target.id === 'news-search') BlogUtils.filterCards(e.target.value.trim());
+});
+
+document.addEventListener('click', function (e) {
+  if (!e.target.classList || !e.target.classList.contains('search-clear')) return;
+  var input = document.getElementById('news-search');
+  if (input) input.value = '';
+  BlogUtils.filterCards('');
+});
+
+/* Apply ?q= once the list has been rendered */
+BlogUtils.applyQueryFromUrl = function () {
+  var m = window.location.search.match(/[?&]q=([^&]*)/);
+  if (!m) return;
+  var q = decodeURIComponent(m[1].replace(/\+/g, ' '));
+  var input = document.getElementById('news-search');
+  if (input) input.value = q;
+  BlogUtils.filterCards(q);
+};
+

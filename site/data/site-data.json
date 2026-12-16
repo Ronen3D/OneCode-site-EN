@@ -43,31 +43,36 @@
       "id": "1",
       "title": "3D Apps",
       "imageUrl": "images/portfolio/3d-apps.png",
-      "description": "Apps that incorporate 3D are today the most powerful tool for capturing user attention over time, and an excellent means for visualizing products and creating advanced learning environments."
+      "description": "Apps that incorporate 3D are today the most powerful tool for capturing user attention over time, and an excellent means for visualizing products and creating advanced learning environments.",
+      "link": "specializations/3d-apps/"
     },
     {
       "id": "2",
       "title": "Cross Platform Development",
       "imageUrl": "images/uploads/2013/10/silder-06.png",
-      "description": "Cross-platform development is the best way to provide users with a consistent experience on mobile, desktop, and everywhere else."
+      "description": "Cross-platform development is the best way to provide users with a consistent experience on mobile, desktop, and everywhere else.",
+      "link": "specializations/webgl-cross-platform/"
     },
     {
       "id": "3",
       "title": "Mobile Apps",
       "imageUrl": "images/uploads/2013/02/app.jpg",
-      "description": "Cross-platform development is the best way to provide users with a consistent experience on mobile, desktop, and everywhere else."
+      "description": "Cross-platform development is the best way to provide users with a consistent experience on mobile, desktop, and everywhere else.",
+      "link": "specializations/mobile-apps/"
     },
     {
       "id": "4",
       "title": "Game Development",
       "imageUrl": "images/uploads/2013/10/silder-061.png",
-      "description": "Games are powerful tools for marketing, messaging, and generating revenue. But not every game! OneCode knows what it takes to put the right elements into your game."
+      "description": "Games are powerful tools for marketing, messaging, and generating revenue. But not every game! OneCode knows what it takes to put the right elements into your game.",
+      "link": "specializations/game-development/"
     },
     {
       "id": "5",
       "title": "HTML5 & WebGL Development",
       "imageUrl": "images/uploads/2014/01/amazon.png",
-      "description": "Games are powerful tools for marketing, messaging, and generating revenue. But not every game! OneCode knows what it takes to put the right elements into your game."
+      "description": "Games are powerful tools for marketing, messaging, and generating revenue. But not every game! OneCode knows what it takes to put the right elements into your game.",
+      "link": "specializations/webgl-html5/"
     }
   ],
   "clients": [
@@ -184,7 +189,7 @@
       "title": "Keren Brown-Tsamir in TheMarker: How Can Israel Limit the Damage of the Tech Crisis to Workforce Diversity?",
       "excerpt": "The tech downturn hits juniors first — developers with little or no experience, and especially those from under-represented groups. In an op-ed for TheMarker, Keren Brown-Tsamir, a board member of the Tech-Career nonprofit, looks at what the crisis means for workforce diversity in Israeli tech, how Low Code can shorten the path for juniors, and why this is exactly the time to hire them.",
       "date": "January 4, 2023",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "News"
       ],
@@ -206,7 +211,7 @@
       "title": "Video: Keren Brown-Tsamir Moderates a Panel on Diversity in Tech at the Tech-Career Annual Conference",
       "excerpt": "At the annual conference of Tech-Career — the nonprofit that trains young Ethiopian-Israelis for careers in high-tech — Keren Brown-Tsamir, a member of its board, moderated a panel on diversity, inclusion and equality in the tech industry. The event was held at Google for Startups together with Ibex Investors, with speakers from leading tech companies and Tech-Career graduates.",
       "date": "December 22, 2022",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "News"
       ],
@@ -229,7 +234,7 @@
       "title": "Video: A New Era in E-Commerce — a Talk by Keren Brown-Tsamir",
       "excerpt": "Most online stores today look alike and feel like a sales warehouse. In this talk, Keren Brown-Tsamir, CEO of OneCode, offers a glimpse of the new era of e-commerce that the next generation of shoppers expects.",
       "date": "August 25, 2015",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "News"
       ],
@@ -253,7 +258,7 @@
       "title": "Keren Brown-Tsamir on Innovation and Creativity in the Startup World: How Crises and Military Reserve Duty Spark Invention",
       "excerpt": "In an era of constant change, startups find themselves in a never-ending race to reinvent themselves. The competitive business reality demands creative thinking. Ironically, extended military reserve service — often viewed as a burden — can be fertile ground for developing creative thinking and driving innovation and entrepreneurship.",
       "date": "January 7, 2025",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "News"
       ],
@@ -275,7 +280,7 @@
       "title": "Keren Brown-Tsamir in an Israel Hayom Interview: \"Work Smarter, Not Harder\"",
       "excerpt": "The AI revolution and new trends in the world of work are creating dramatic changes. Attorney Keren Brown-Tsamir, who mentors startups in their founding and growth stages and helps employers recruit and motivate employees in a smart and flexible way adapted to changing times: \"You need to see the artificial intelligence revolution as an opportunity, not a threat, and get to know the advanced tools that significantly improve the way we work.\"",
       "date": "September 11, 2023",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "News"
       ],
@@ -295,7 +300,7 @@
       "title": "A Multidimensional Challenge: Fitting 3D Into a Web Page?",
       "excerpt": "An article by Ronen Tsamir, CTO of OneCode, on Point Cloud and the Potree library for displaying large-scale 3D on web pages.",
       "date": "May 30, 2018",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "News",
         "Articles"
@@ -316,7 +321,7 @@
       "title": "The Entrepreneur's Holy Grail (MVP) and How to Reach It",
       "excerpt": "An article by Keren Brown-Tsamir, founder and CEO of OneCode, on the critical importance of MVP along with several key tips for managing it effectively.",
       "date": "July 16, 2017",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "News",
         "Articles"
@@ -339,7 +344,7 @@
       "title": "\"A great idea, no matter how good, and even a solid execution of it, aren't always enough. A good advisor or the right partner can make all the difference for a venture's success\" — Keren Zavit with Keren Brown-Tsamir",
       "excerpt": "Keren Brown-Tsamir is the founder and CEO of OneCode, a software house specializing in app development and 3D. An economist and attorney with an LLM from Bar-Ilan University, she is involved with numerous startups as an advisor and mentor — from the idea stage and proof of concept (POC) all the way through development — with the actual development carried out by her software house, OneCode.",
       "date": "March 11, 2016",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "News",
         "Articles"
@@ -360,7 +365,7 @@
       "title": "From Flash to HTML5 – How to Do It Right?",
       "excerpt": "Ronen Tsamir, CTO, presents in a guest article written for Passover how to migrate from Flash apps to HTML5 without spending 40 years in the desert. Is it really time to make the switch, and how can you shorten the journey?",
       "date": "March 31, 2015",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "News",
         "Articles"
@@ -378,18 +383,16 @@
     {
       "id": "1",
       "slug": "interview-with-keren-tzamir-brown",
-      "title": "Interview with Keren Tzamir Brown – A mentor for startups, an entrepreneur, and an activist for women in the Hi-Tech industry",
-      "excerpt": "Keren Brown Tsamir is a lawyer and economist specializing in accompanying start-ups in their preliminary stages. She helps entrepreneurs to change their thinking regarding employee management in the hybrid age, including recruiting, retaining, and managing employees in Israel, and opening…",
+      "title": "Interview with Keren Brown-Tsamir: A Mentor for Startups, an Entrepreneur, and an Advocate for Women in High-Tech",
+      "excerpt": "Keren Brown-Tsamir is an economist and attorney who mentors startups in their founding and early growth stages. She helps entrepreneurs rethink how work is managed in the hybrid era, including recruiting, retaining and managing employees in Israel and building development centers abroad.",
       "date": "March 29, 2022",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "News"
       ],
       "imageUrl": "images/blog/post1-portrait.jpg",
       "commentCount": 0,
-      "press": {
-        "kind": "Interview with Keren Brown-Tsamir"
-      }
+      "imageAlt": "Keren Brown-Tsamir"
     },
     {
       "id": "2",
@@ -397,7 +400,7 @@
       "title": "From Founding Startups to Founding Her Own — to Advancing Women in Tech: Meet Keren Brown-Tsamir",
       "excerpt": "Keren Brown-Tsamir is an economist and attorney who mentors startups in their early founding and growth stages. She helps them rethink workforce management in the hybrid era, including recruiting, retaining, and managing employees in Israel, and establishing development centers abroad. She is currently also leading a new startup she founded in the field of 3D real estate and the integration of real-world real estate in the metaverse. A special interview.",
       "date": "March 7, 2022",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "News"
       ],
@@ -416,10 +419,10 @@
     {
       "id": "3",
       "slug": "keren-demarker-powerful-women-2021",
-      "title": "Keren Brown-Tsamir in TheMarker's Special Issue on Powerful Women of 2021",
-      "excerpt": "Navigating the New World of Startups<br>Attorney Keren Brown-Tsamir, who mentors startups in their early stages and builds combined teams in Israel and around the world, shares insights on shifts in the hi-tech employment landscape. As someone who transformed her own work style in the wake of COVID-19, she urges employers to recognize that the world of work has changed and to embrace hybrid and remote work arrangements, along with the necessary management adjustments.",
+      "title": "Keren Brown-Tsamir in TheMarker's Leadership 2021 Special Issue",
+      "excerpt": "Navigating the New World of Startups<br>Attorney Keren Brown-Tsamir, who mentors startups in their early stages and builds combined teams in Israel and around the world, shares insights on shifts in the high-tech employment landscape. As someone who transformed her own work style in the wake of COVID-19, she urges employers to recognize that the world of work has changed and to embrace hybrid and remote work arrangements, along with the necessary management adjustments.",
       "date": "March 9, 2021",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "News",
         "General"
@@ -429,7 +432,7 @@
       "externalUrl": "https://www.themarker.com/labels/leaders21/2021-03-09/ty-article-labels/0000017f-f88f-d2d5-a9ff-f88f26ea0000",
       "press": {
         "source": "themarker",
-        "kind": "Profile in the Leaders 2021 special issue",
+        "kind": "Profile in the Leadership 2021 special issue",
         "language": "Hebrew"
       },
       "archiveUrl": "press/keren-demarker-powerful-women-2021/"
@@ -440,7 +443,7 @@
       "title": "The Human in the App Wins – Lessons from Designing an Education App",
       "excerpt": "By: Tamar Konig, Product & Project Manager, OneCode. Lately, we have been seeing more entrepreneurs and organizations that are not tech-native by DNA who understand they need to make the leap to the digital world.",
       "date": "August 5, 2018",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "Articles"
       ],
@@ -454,7 +457,7 @@
       "title": "The Potree Library: The Key to Bringing Point Clouds to the Web for 3D Visualization",
       "excerpt": "The library that enables displaying point clouds in web applications, providing users with 3D views of large areas.",
       "date": "February 15, 2018",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "3D",
         "Articles"
@@ -467,9 +470,9 @@
       "id": "6",
       "slug": "virtual-exhibition-israeltech",
       "title": "IsraTech Virtual Exhibition, Built on OneCode Technology",
-      "excerpt": "A new 3D virtual exhibition from Medium has launched.",
+      "excerpt": "A new 3D virtual exhibition by our client Medium has launched.",
       "date": "November 16, 2017",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "HTML 5",
         "News"
@@ -484,7 +487,7 @@
       "title": "The MR Era – A Reality Check",
       "excerpt": "Now is the time for forward-thinking app developers and entrepreneurs to look beyond the smartphone screen.",
       "date": "October 15, 2017",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "News",
         "Articles"
@@ -499,12 +502,13 @@
       "title": "Chrome Killed Flash (or: The Illusion of Working Flash)",
       "excerpt": "Flash is out of Chrome 56! This should be the version that finally kills Flash on the web.",
       "date": "February 5, 2017",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "HTML 5"
       ],
       "imageUrl": "images/blog/post8.jpg",
-      "commentCount": 0
+      "commentCount": 0,
+      "archived": true
     },
     {
       "id": "9",
@@ -512,7 +516,7 @@
       "title": "Recommended Software Development Companies by Start Israel",
       "excerpt": "Software development is no simple business, especially when there are so many options on the market.",
       "date": "April 4, 2016",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "General",
         "Articles"
@@ -527,7 +531,7 @@
       "title": "Migrating a Flash App to HTML5 – Is It Time?",
       "excerpt": "Is it time to migrate your Flash application to HTML5?",
       "date": "January 31, 2016",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "HTML 5",
         "Articles"
@@ -543,7 +547,7 @@
       "title": "Wanted: Pioneers in the Fourth Dimension",
       "excerpt": "This is going to be the year of virtual worlds.",
       "date": "December 16, 2015",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "3D",
         "News",
@@ -557,9 +561,9 @@
       "id": "12",
       "slug": "giga-b-interview-3d-virtual-stores",
       "title": "Interview on Giga-B About 3D Virtual Stores",
-      "excerpt": "Following the launch of Trdishops – a platform for building 3D virtual stores.",
+      "excerpt": "Following the launch of Tridshops – a platform for building 3D virtual stores.",
       "date": "June 25, 2015",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "News",
         "General"
@@ -574,7 +578,7 @@
       "title": "Flash Developer Wanted",
       "excerpt": "Be part of the evolution…. OneCode is looking for Flash developers.",
       "date": "March 18, 2015",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "News",
         "Development Jobs",
@@ -590,7 +594,7 @@
       "title": "OneCode Brings the Multitasking Challenge to the Gaming World",
       "excerpt": "OneCode has completed development of a new game, VIVA DIAMONDS.",
       "date": "November 19, 2014",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "News"
       ],
@@ -604,7 +608,7 @@
       "title": "App Development with PhoneGap",
       "excerpt": "PhoneGap is an effective tool for converting HTML5 content into a native app.",
       "date": "December 17, 2013",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "Articles"
       ],
@@ -618,7 +622,7 @@
       "title": "30% Savings in Cross Platform Development",
       "excerpt": "Two-thirds of developers achieve time and cost savings of more than 30%.",
       "date": "October 21, 2013",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "News"
       ],
@@ -632,7 +636,7 @@
       "title": "Congratulations to Onavo – Will This Change the Local Market?",
       "excerpt": "Until this week, Israel was just a small, obscure dot on Facebook's map.",
       "date": "October 21, 2013",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "News",
         "Articles"
@@ -647,7 +651,7 @@
       "title": "From Online Stores to Virtual Malls",
       "excerpt": "Why did people abandon street-level stores and move to shopping malls?",
       "date": "October 21, 2013",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "3D",
         "Articles"
@@ -662,7 +666,7 @@
       "title": "HTML5 – One of the Top 10 Enterprise Computing Trends in 2014",
       "excerpt": "We are on the verge of a maturation phase for mobile as a platform for true personal computing.",
       "date": "October 21, 2013",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "HTML 5",
         "Articles"
@@ -735,17 +739,6 @@
       "imageUrl": "images/projects/plane.jpg"
     },
     {
-      "id": "7",
-      "slug": "dont-wake-papa-unity",
-      "title": "Unity Game Development: Don't Wake Papa",
-      "description": "Don't Wake Papa — development of a Unity-based game app for Android and iOS. The game challenges the player's reaction speed.",
-      "categories": [
-        "Games",
-        "UNITY"
-      ],
-      "imageUrl": "images/projects/papa.jpg"
-    },
-    {
       "id": "8",
       "slug": "baby-tv-games",
       "title": "Three Games for Baby TV",
@@ -793,13 +786,17 @@
     {
       "id": "12",
       "slug": "dont-wake-papa-mobile",
-      "title": "Don't Wake Papa Mobile Game Development",
-      "description": "A new game combining timing skills, quick reaction, focus, and competition. The goal is to not wake up Papa.",
+      "title": "Don't Wake Papa – Mobile Game (Unity)",
+      "description": "A game that combines timing, quick reactions, focus and competition: the goal is not to wake up Papa. Developed in Unity as a game app for Android and iOS that challenges the player's reaction speed.",
       "categories": [
+        "Games",
         "Applications",
-        "Games"
+        "Unity"
       ],
-      "imageUrl": "images/projects/papa-mobile.jpg"
+      "imageUrl": "images/projects/papa-mobile.jpg",
+      "gallery": [
+        "images/projects/papa.jpg"
+      ]
     },
     {
       "id": "13",
@@ -851,26 +848,28 @@
     "Cross Platform",
     "Games",
     "HTML5",
-    "UNITY"
+    "Unity"
   ],
   "teamMembers": [
     {
       "id": "1",
       "name": "Keren Brown-Tsamir",
       "role": "CEO",
-      "bio": "With the broad perspective of a CEO, the attention to detail of an attorney, and the multitasking skills of a mother of two — she leads the OneCode OneVision vision that has guided the company since its founding.",
-      "email": "brownkeren@gmail.com",
+      "bio": "With the broad perspective of a CEO, the attention to detail of an attorney, and the multitasking skills of a mother of two, she has led OneCode's One Vision approach since the company's founding.",
+      "email": "keren.browntsamir@gmail.com",
       "linkedinUrl": "https://www.linkedin.com/in/keren-brown-tsamir-161aa44/",
-      "imageUrl": "images/team/keren.png"
+      "imageUrl": "images/team/keren.png",
+      "background": "Keren has a rich background in managing high-tech companies. She has extensive experience in creating new markets, growing market share in competitive markets and building differentiation, and a proven ability to identify the technologies that can move a company forward and to focus on high-value activities."
     },
     {
       "id": "2",
       "name": "Ronen \"Ranger\" Tsamir",
       "role": "CTO",
       "bio": "Armed with a wide-angle view and a long-range scope, and after conducting a full terrain survey and choosing the tools that fit the project and business needs precisely — he guides projects safely to their destination.",
-      "email": "onen.tsamir@gmail.com",
+      "email": "ronen.tsamir@gmail.com",
       "linkedinUrl": "https://www.linkedin.com/in/ronentsamir/",
-      "imageUrl": "images/team/ronen.png"
+      "imageUrl": "images/team/ronen.png",
+      "background": "Ronen is an expert in developing rich 3D environments and multimedia engines. He has served as development manager and technical lead at several companies and startups, and as a consultant to companies such as Revolver and Playtika. He led the development of 3D engines that integrate into Adobe software."
     }
   ],
   "categories": [
