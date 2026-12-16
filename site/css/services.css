@@ -34,14 +34,21 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 40px;
+  gap: 32px;
   margin-bottom: 20px;
 }
 
 .tech-logo {
+  width: auto;
   height: auto;
   object-fit: contain;
-  max-height: 70px;
+  max-height: 44px;
+}
+
+.tech-logo-ai {
+  width: 46px;
+  height: 46px;
+  max-height: none;
 }
 
 /* Services grid */
