@@ -3,7 +3,7 @@
     {
       "id": "1",
       "title": "Cross Platform with WebGL",
-      "description": "The right way to build apps — with immediate and long-term savings on development and maintenance costs. Develop for all platforms with a single codebase: Android, iPhone, all browser types, SmartTV, social networks, and more.",
+      "description": "The right way to build apps — with immediate and long-term savings on development and maintenance costs. Develop for all platforms with a single codebase: Android, iPhone, every browser, smart TVs and more.",
       "icon": "🌐",
       "iconImage": "images/services/UserCircle.png"
     },
@@ -187,7 +187,7 @@
       "id": "26",
       "slug": "keren-brown-tech-crisis-diversity",
       "title": "Keren Brown-Tsamir in TheMarker: How Can Israel Limit the Damage of the Tech Crisis to Workforce Diversity?",
-      "excerpt": "The tech downturn hits juniors first — developers with little or no experience, and especially those from under-represented groups. In an op-ed for TheMarker, Keren Brown-Tsamir, a board member of the Tech-Career nonprofit, looks at what the crisis means for workforce diversity in Israeli tech, how Low Code can shorten the path for juniors, and why this is exactly the time to hire them.",
+      "excerpt": "The tech downturn hits juniors first — developers with little or no experience, and especially those from under-represented groups. In an op-ed for TheMarker, Keren Brown-Tsamir, a board member of the Tech-Career nonprofit, looks at what the crisis means for workforce diversity in Israeli tech, how low-code tools can shorten the path for juniors, and why this is exactly the time to hire them.",
       "date": "January 4, 2023",
       "author": "OneCode",
       "categories": [
@@ -278,7 +278,7 @@
       "id": "21",
       "slug": "keren-brown-work-smarter-israel-hayom",
       "title": "Keren Brown-Tsamir in an Israel Hayom Interview: \"Work Smarter, Not Harder\"",
-      "excerpt": "The AI revolution and new trends in the world of work are creating dramatic changes. Attorney Keren Brown-Tsamir, who mentors startups in their founding and growth stages and helps employers recruit and motivate employees in a smart and flexible way adapted to changing times: \"You need to see the artificial intelligence revolution as an opportunity, not a threat, and get to know the advanced tools that significantly improve the way we work.\"",
+      "excerpt": "The AI revolution and new trends in the world of work are creating dramatic changes. Attorney Keren Brown-Tsamir, who mentors startups in their founding and growth stages and helps employers recruit and motivate employees in a smart and flexible way adapted to changing times, says: \"You need to see the artificial intelligence revolution as an opportunity, not a threat, and get to know the advanced tools that significantly improve the way we work.\"",
       "date": "September 11, 2023",
       "author": "OneCode",
       "categories": [
@@ -341,8 +341,8 @@
     {
       "id": "24",
       "slug": "keren-zavit-keren-brown-startup-success",
-      "title": "\"A great idea, no matter how good, and even a solid execution of it, aren't always enough. A good advisor or the right partner can make all the difference for a venture's success\" — Keren Zavit with Keren Brown-Tsamir",
-      "excerpt": "Keren Brown-Tsamir is the founder and CEO of OneCode, a software house specializing in app development and 3D. An economist and attorney with an LLM from Bar-Ilan University, she is involved with numerous startups as an advisor and mentor — from the idea stage and proof of concept (POC) all the way through development — with the actual development carried out by her software house, OneCode.",
+      "title": "\"A great idea, no matter how good, and even a solid execution of it, aren't always enough. A good advisor or the right partner can make all the difference for a venture's success\" — Keren Zavit interviews Keren Brown-Tsamir",
+      "excerpt": "Keren Brown-Tsamir is the founder and CEO of OneCode, a software house specializing in app development and 3D. An economist and attorney with an LL.M. from Bar-Ilan University, she is involved with numerous startups as an advisor and mentor — from the idea stage and proof of concept (POC) all the way through development — with the actual development carried out by her software house, OneCode.",
       "date": "March 11, 2016",
       "author": "OneCode",
       "categories": [
@@ -363,7 +363,7 @@
       "id": "25",
       "slug": "flash-to-html5-how-to",
       "title": "From Flash to HTML5 – How to Do It Right?",
-      "excerpt": "Ronen Tsamir, CTO, presents in a guest article written for Passover how to migrate from Flash apps to HTML5 without spending 40 years in the desert. Is it really time to make the switch, and how can you shorten the journey?",
+      "excerpt": "Ronen Tsamir, CTO, explains, in a Passover-themed guest article, how to migrate from Flash apps to HTML5 without spending 40 years in the desert. Is it really time to make the switch, and how can you shorten the journey?",
       "date": "March 31, 2015",
       "author": "OneCode",
       "categories": [
@@ -721,7 +721,7 @@
       "id": "5",
       "slug": "running-monkey",
       "title": "Running Monkey Game Development",
-      "description": "A RUNNER game engine that allows collecting falling items, accumulating points, and dodging obstacles.",
+      "description": "A runner-game engine that allows collecting falling items, accumulating points, and dodging obstacles.",
       "categories": [
         "Games"
       ],
@@ -766,7 +766,7 @@
       "id": "10",
       "slug": "virtual-exhibition-3d",
       "title": "Real-Time 3D Virtual Exhibition Development for Medium",
-      "description": "A 3D virtual exhibition — the first of its kind to run in any browser on any device with high performance, no plug-in installation required.",
+      "description": "A 3D virtual exhibition — one of the first of its kind to run in any browser on any device with high performance, no plug-in installation required.",
       "categories": [
         "3D",
         "Cross Platform"
