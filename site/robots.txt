@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://onecodeworks.com/demos/site/sitemap.xml
+Sitemap: https://onecodeworks.com/sitemap.xml
+Sitemap: https://onecodeworks.com/site-HE/sitemap.xml

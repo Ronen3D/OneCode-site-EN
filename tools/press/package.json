@@ -1,0 +1,9 @@
+{
+  "name": "onecode-press-tools",
+  "private": true,
+  "description": "Capture press articles for the OneCode archive (not part of the website output)",
+  "devDependencies": {
+    "playwright": "^1.58.2",
+    "sharp": "^0.34.5"
+  }
+}

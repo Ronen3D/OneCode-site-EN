@@ -35,6 +35,7 @@ document.addEventListener('DOMContentLoaded', function () {
   fetch(siteBase + 'data/site-data.json')
     .then(function (r) { return r.json(); })
     .then(function (data) {
+      BlogUtils.useData(data);
       var filtered = BlogUtils.sortPostsByDate(data.blogPosts.filter(function (post) {
         return post.categories.some(function (c) {
           return c.toLowerCase() === category.name.toLowerCase();
@@ -51,5 +52,6 @@ document.addEventListener('DOMContentLoaded', function () {
 
       var sidebar = document.getElementById('blog-sidebar');
       if (sidebar) sidebar.innerHTML = BlogUtils.renderSidebar(data.blogPosts);
+      BlogUtils.applyQueryFromUrl();
     });
 });

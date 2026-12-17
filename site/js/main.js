@@ -29,6 +29,17 @@ document.addEventListener('DOMContentLoaded', function () {
         if (window.innerWidth <= 767) {
           e.preventDefault();
           item.classList.toggle('dropdown-open');
+          trigger.setAttribute('aria-expanded', item.classList.contains('dropdown-open'));
+        }
+      });
+      /* keyboard: Enter / Space open the submenu and move focus to its first link */
+      trigger.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          item.classList.add('dropdown-open');
+          trigger.setAttribute('aria-expanded', 'true');
+          var first = item.querySelector('.nav-dropdown a');
+          if (first) first.focus();
         }
       });
     }

@@ -2,11 +2,12 @@ document.addEventListener('DOMContentLoaded', function () {
   fetch(siteBase + 'data/site-data.json')
     .then(function (res) { return res.json(); })
     .then(function (data) {
+      BlogUtils.useData(data);
       renderServices(data.services);
       renderPortfolioCategories(data.portfolioCategories);
       renderClients(data.clients);
       var sortedPosts = BlogUtils.sortPostsByDate(data.blogPosts.filter(function (p) { return !p.archived; }));
-      renderRecentBlog(sortedPosts.slice(0, 4));
+      renderRecentBlog(sortedPosts.slice(0, 6));
       renderSpecializations(data.specializations);
     });
 
@@ -17,7 +18,7 @@ document.addEventListener('DOMContentLoaded', function () {
     services.forEach(function (s) {
       var extra = '';
       if (s.id === '3') {
-        extra = ' <a href="' + siteBase + 'portfolio/" class="read-more-link">Read more about One Vision</a>';
+        extra = ' <a href="' + siteBase + 'solutions/one-vision/" class="read-more-link">Read more about One Vision</a>';
       }
       var iconHtml = s.iconImage
         ? '<img src="' + siteBase + s.iconImage + '" alt="' + s.title + '" class="service-icon-img">'
@@ -37,10 +38,10 @@ document.addEventListener('DOMContentLoaded', function () {
     var html = '';
     cats.forEach(function (cat) {
       html += '<div class="portfolio-card">' +
-        '<a href="' + siteBase + 'portfolio/" class="portfolio-image-link">' +
+        '<a href="' + siteBase + (cat.link || 'portfolio/') + '" class="portfolio-image-link">' +
         '<img src="' + siteBase + cat.imageUrl + '" alt="' + cat.title + '" class="portfolio-image">' +
         '</a>' +
-        '<h3 class="portfolio-title"><a href="' + siteBase + 'portfolio/" class="portfolio-title-link">' + cat.title + '</a></h3>' +
+        '<h3 class="portfolio-title"><a href="' + siteBase + (cat.link || 'portfolio/') + '" class="portfolio-title-link">' + cat.title + '</a></h3>' +
         '<p class="portfolio-desc">' + cat.description + '</p>' +
         '</div>';
     });
@@ -66,16 +67,7 @@ document.addEventListener('DOMContentLoaded', function () {
     var container = document.getElementById('recent-blog-grid');
     if (!container) return;
     var html = '';
-    posts.forEach(function (p) {
-      html += '<div class="recent-blog-item">' +
-        '<a href="' + siteBase + 'blog/' + p.slug + '/" class="recent-blog-image-wrap">' +
-        '<img src="' + siteBase + p.imageUrl + '" alt="' + p.title + '" loading="lazy">' +
-        '<div class="recent-blog-overlay"><span>Read more</span></div>' +
-        '</a>' +
-        '<h3 class="recent-blog-title"><a href="' + siteBase + 'blog/' + p.slug + '/">' + p.title + '</a></h3>' +
-        '<div class="recent-blog-meta">' + p.date + '</div>' +
-        '</div>';
-    });
+    posts.forEach(function (p) { html += BlogUtils.renderNewsCard(p); });
     container.innerHTML = html;
   }
 

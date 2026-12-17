@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Archived copy: A Multidimensional Challenge: Fitting 3D Into a Web Page? | OneCode</title>
+  <meta name="description" content="Archived copy of an article published in Start Israel on May 30, 2018.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://www.startisrael.co.il/article/1943">
+  <link rel="icon" href="../../favicon.png" type="image/png">
+  <link rel="stylesheet" href="../../css/press-archive.css">
+</head>
+<body class="arch-page src-startisrael">
+
+<header class="arch-bar">
+  <a href="../../" class="arch-bar-logo"><img src="../../images/uploads/2013/10/onecode-novision.jpg" alt="OneCode" width="170" height="28"></a>
+  <a href="../../blog/point-cloud-3d-web-challenge/" class="arch-bar-back">&larr; Back to OneCode News</a>
+</header>
+
+<div class="arch-notice">
+  <div class="arch-notice-inner">
+    <span class="arch-notice-badge">Archived copy</span>
+    <p>This article was published in <strong>Start Israel</strong> on May 30, 2018 (in Hebrew). OneCode keeps this copy so it stays available if the original page is moved or removed. All rights belong to the original publisher.</p>
+    <a class="arch-notice-link" href="https://www.startisrael.co.il/article/1943" target="_blank" rel="noopener noreferrer">Open the original &#8599;</a>
+  </div>
+</div>
+
+<main class="arch-main">
+  <div class="arch-tabs" role="tablist" aria-label="How to view the article">
+    <button type="button" role="tab" id="tab-snapshot" aria-controls="view-snapshot" aria-selected="true">Original layout</button>
+    <button type="button" role="tab" id="tab-text" aria-controls="view-text" aria-selected="false">Text version</button>
+  </div>
+  <section class="arch-view arch-snapshot" id="view-snapshot" role="tabpanel" aria-labelledby="tab-snapshot">
+    <a href="snapshot.webp" target="_blank" rel="noopener" title="Open the full-size image">
+      <img src="snapshot.webp" alt="Snapshot of the article page as published in Start Israel">
+    </a>
+    <p class="arch-snapshot-note">Snapshot of the original page, captured 2026-12-15. Tap the image to open it full size.</p>
+  </section>
+  <article class="arch-view arch-text" id="view-text" lang="he" dir="rtl" role="tabpanel" hidden>
+    <div class="arch-masthead"><img class="arch-src-logo is-dark" src="../../images/press/logos/startisrael.png" alt="Start Israel"><span class="arch-masthead-date">30.5.2018</span></div>
+    
+    <h1>אתגר רחב ממדים: לדחוס תלת ממד לעמוד אינטרנט?</h1>
+    <p class="arch-dek">אתגר רחב ממדים: לדחוס תלת ממד לעמוד אינטרנט?</p>
+    <div class="arch-body">
+      <p>מתכננים לפתח מערכות עם תלת ממד עשיר ומדויק? הכירו את האתגר הגדול בתחום ואת הפתרון החכם שיצרו עבורכם.</p>
+      <figure><img src="images/img1.jpg" alt="אתגר רחב ממדים: לדחוס תלת ממד לעמוד אינטרנט?" loading="lazy"></figure>
+      <p>בשנים האחרונות דפדפני ה-WEB פיתחו את האפשרות להציג תלת ממד בצורה איכותית באמצעות טכנולוגיה שנקראת WebGL, וכיום הטכנולוגיה נתמכת כיום גם בדפדפנים של ניידים (מאז גרסת Android 5 ו-iOS 8.1). יזמים וארגונים מיהרו לנצל את הטכנולוגיה כדי ליצור יישומי WEB פורצי דרך כגון tinkercard ליצירת מודלים להדפסה, MapBox להצגת מפות ומבנים בתלת ממד, פתרונות להדמיית דירות וכמובן הרבה משחקים. אבל עם התיאבון באים האתגרים, ואם בדרך כלל מדברים על יתרון לגודל, כאן כבר מדובר על ממד אחר.</p>
+      <h2>האתגר</h2>
+      <p>כאשר רוצים להציג גופים אמיתיים, גדולים ומפורטים על גבי הרשת נוצרת בעיה: כמות המידע העצומה שיש להעביר במקרה זה מאריכה מאוד את זמן ההורדה למחשב וכוח המחשוב שנדרש להצגתם לא היה זמין בכל מחשב, שלא לדבר על מכשירים ניידים.</p>
+      <p>מהו Point Cloud?</p>
+      <p>כדי להבין את האתגר שעומד מאחורי העבודה בתלת ממד ברשת עם גופים אמיתיים יש להבין את הרעיון של ענן הנקודות. כאשר סורקים גופים בתלת ממד - בין אם באמצעות רצף של תמונות מזוויות שונות, באמצעות לייזר או כל אמצעי אחר - מקבלים אוסף של נקודות במרחב הנקרא Point Cloud.</p>
+      <p>כל נקודה ב-Point Cloud מקבלת ערכים של מיקום X, Y ו- Z וכן צבע RGB. כך לדוגמה, אם בוצע רצף של תמונות, תמונות אלה יוזנו לאלגוריתם שינתח אותן על פי נתוני הזווית והמיקום של כל תמונה. כתוצאה מהניתוח ייווצר מאגר הנתונים של Point Cloud, כלומר רשימה ארוכה של נתוני Z, Y ,X וצבע. באופן דומה ניתן לסרוק בשיטה זו מבנים שלמים, רכבים, מטוסים, או כל אובייקט גדול אחר. את אוסף הנקודות הזה תוכנות ואפליקציות מסוגלות לתרגם חזרה לאובייקט וירטואלי שאותו ניתן להציג, להזיז, לסובב ואף לנוע בתוכו.</p>
+      <p>כמובן, שכאשר מדובר בסריקה של מרחבים או אובייקטים גדולים, נוצר ענן נקודות עצום שלרוב יהיה גדול מכדי להיות מאוחסן על גבי זיכרון של מכשיר טלפון או אפילו מחשב רגיל. כדי להתמודד עם המשימה יש צורך לארגן את הנתונים בשיטה חסכונית מקומית זיכרון, ועל פי סדר מסוים שיאפשר שליפה מהירה, ומעבר לכך גם עריכה שלהם.</p>
+      <h2>הפתרון: Potree</h2>
+      <p>Potree היא ספרייה שפותחה במיוחד כדי להציג ענני נקודות על פי שיטה מתקדמת וחסכונית שכזו, ובמיוחד ב-Web. היתרון הגדול של Potree הוא היכולת להציג בכל רגע נתון למשתמש רק את המידע הרלוונטי עבורו. בכך היא מצמצמת את כמות הנקודות שיש לעבד ואת כוח המחשב הנדרש. למעשה, Potree היא הכלי היחיד כיום להצגת מידע עשיר שכזה ב- WEB באופן יעיל.</p>
+      <p>ניקח לדוגמה בניין שצולם על ידי רחפן מעשרות זוויות שונות. לממדי ה-X וה-Y ונתון הצבע הרגילים שקיימים עבור כל נקודה בכל תמונה, יתווסף גם נתון של גובה. כעת נוצר לנו ענן נקודות גדול, שאם ננסה להעביר אותו בשלמותו למכשיר הקצה נפגע כנראה בחוויית המשתמש. אך על פי האלגוריתם של Potree, אם נסתכל על מודל הבניין מרחוק יוצג לנו רק המספר המינימלי של נקודות כך שהמודל יראה &quot;חלק&quot; ו&quot;שלם&quot;, זאת למרות שהוא לא מכיל את כל הנקודות שנאספו. ככל שנתקרב ונעשה זום, יותר ויותר נקודות ייחשפו לנו אבל רק של האזור אליו אנחנו מסתכלים. החיסכון במשאבים הוא עצום וחווית המשתמש היא חלקה ומהנה.</p>
+      <p>כאן תוכלו לראות הצגת גבהים על גבי המודל (לפי צבעים).</p>
+      <h2>תלת ממד - עולם אין-סופי של אפשרויות</h2>
+      <p>בין היישומים בהם משתמשים ב-Potree ניתן למנות הצגה של שטח גאוגרפי, כולל היכולת להוסיף קווים ואיורים על גבי השטח הווירטואלי. Potree יכול לשמש כדי להציג מבנים כגון גשרים, מפעלים ומבנים היסטוריים. ניתן גם לייצר שכבות של מידע – לדוגמה, הדמיה של מבנה על גבי תוואי שטח. ניתן להיעזר בספרייה כדי לעבד את המידע ולהציגו במודלים שונים – כגון הצגה של גובה על פי צבעים, לבצע מדידות על בסיס המודל התלת ממדי ולהוריד או להוסיף שכבות של נתונים. היישומים הם אין-סופיים – החל מיישום המאפשר לכוחות ביטחון להתנהל בשטח בלתי מוכר, דרך ארגון מידע ויזואלי לקבלת החלטות בקרב הנהלות ארגונים, מחקר, וכלה באפליקציות למשתמש הפרטי כגון משחקים.</p>
+      <p>אנחנו רואים יותר ויותר יזמים פונים לעולמות התלת ממד כדי ליצור חוויות משתמש עשירות ופורצות דרך. על אף שהביצועים הטכנולוגיים ועוצמת המחשוב גדלים במהירות, עדיין התלת ממד מייצר אתגרים ייחודיים שדורשים פתרונות מיוחדים ומתוחכמים. אך כפי שאנחנו יודעים, טכנולוגיה היא רק אמצעי, וכאשר יש רעיון טוב שיכול לעשות שינוי בעולם, תמיד יימצא הפתרון הטכנולוגי המתאים. ותלת הממד הוא עולם עצום שרק מחכה ליזמים עם הרעיון הגדול הבא.</p>
+    </div>
+    <p class="arch-source-line">פורסם במקור ב-Start Israel: <a href="https://www.startisrael.co.il/article/1943" target="_blank" rel="noopener noreferrer" dir="ltr">startisrael.co.il/article/1943</a></p>
+  </article>
+</main>
+
+<footer class="arch-footer">
+  <p>Archived by <a href="../../">OneCode</a> for reference. &copy; Start Israel &mdash; all rights reserved to the original publisher.</p>
+</footer>
+
+<script>
+(function () {
+  var tabs = document.querySelectorAll('.arch-tabs [role="tab"]');
+  if (!tabs.length) return;
+  function show(id) {
+    tabs.forEach(function (t) {
+      var on = t.getAttribute('aria-controls') === id;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+    });
+  }
+  tabs.forEach(function (t) {
+    t.addEventListener('click', function () { show(t.getAttribute('aria-controls')); });
+  });
+  /* On phones the snapshot text is too small to read: start with the text version */
+  show(window.matchMedia('(max-width: 700px)').matches ? 'view-text' : 'view-snapshot');
+})();
+</script>
+</body>
+</html>

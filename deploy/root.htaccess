@@ -1,0 +1,16 @@
+# ---------------------------------------------------------------
+# OneCode - English site at the domain root, Hebrew site at /site-HE/
+# Goes in public_html/.htaccess (merge with what is already there,
+# do not replace lines added by cPanel, e.g. PHP version or SSL).
+# ---------------------------------------------------------------
+RewriteEngine On
+
+# Old demo addresses -> new addresses (301 = permanent; keeps the rest of the path)
+RewriteRule ^demos/site-en(?:/(.*))?$ /$1 [R=301,L,NE]
+RewriteRule ^demos/site(?:/(.*))?$ /site-HE/$1 [R=301,L,NE]
+
+# Lower-case variant of the Hebrew path
+RewriteRule ^site-he(?:/(.*))?$ /site-HE/$1 [R=301,L,NE]
+
+# Missing addresses show the English "page not found" page
+ErrorDocument 404 /404.html

@@ -3,7 +3,7 @@
     {
       "id": "1",
       "title": "Cross Platform with WebGL",
-      "description": "The right way to build apps — with immediate and long-term savings on development and maintenance costs. Develop for all platforms with a single codebase: Android, iPhone, all browser types, SmartTV, social networks, and more.",
+      "description": "The right way to build apps — with immediate and long-term savings on development and maintenance costs. Develop for all platforms with a single codebase: Android, iPhone, every browser, smart TVs and more.",
       "icon": "🌐",
       "iconImage": "images/services/UserCircle.png"
     },
@@ -43,31 +43,36 @@
       "id": "1",
       "title": "3D Apps",
       "imageUrl": "images/portfolio/3d-apps.png",
-      "description": "Apps that incorporate 3D are today the most powerful tool for capturing user attention over time, and an excellent means for visualizing products and creating advanced learning environments."
+      "description": "Apps that incorporate 3D are today the most powerful tool for capturing user attention over time, and an excellent means for visualizing products and creating advanced learning environments.",
+      "link": "specializations/3d-apps/"
     },
     {
       "id": "2",
       "title": "Cross Platform Development",
       "imageUrl": "images/uploads/2013/10/silder-06.png",
-      "description": "Cross-platform development is the best way to provide users with a consistent experience on mobile, desktop, and everywhere else."
+      "description": "Cross-platform development is the best way to provide users with a consistent experience on mobile, desktop, and everywhere else.",
+      "link": "specializations/webgl-cross-platform/"
     },
     {
       "id": "3",
       "title": "Mobile Apps",
       "imageUrl": "images/uploads/2013/02/app.jpg",
-      "description": "Cross-platform development is the best way to provide users with a consistent experience on mobile, desktop, and everywhere else."
+      "description": "Cross-platform development is the best way to provide users with a consistent experience on mobile, desktop, and everywhere else.",
+      "link": "specializations/mobile-apps/"
     },
     {
       "id": "4",
       "title": "Game Development",
       "imageUrl": "images/uploads/2013/10/silder-061.png",
-      "description": "Games are powerful tools for marketing, messaging, and generating revenue. But not every game! OneCode knows what it takes to put the right elements into your game."
+      "description": "Games are powerful tools for marketing, messaging, and generating revenue. But not every game! OneCode knows what it takes to put the right elements into your game.",
+      "link": "specializations/game-development/"
     },
     {
       "id": "5",
       "title": "HTML5 & WebGL Development",
       "imageUrl": "images/uploads/2014/01/amazon.png",
-      "description": "Games are powerful tools for marketing, messaging, and generating revenue. But not every game! OneCode knows what it takes to put the right elements into your game."
+      "description": "Games are powerful tools for marketing, messaging, and generating revenue. But not every game! OneCode knows what it takes to put the right elements into your game.",
+      "link": "specializations/webgl-html5/"
     }
   ],
   "clients": [
@@ -179,32 +184,116 @@
   ],
   "blogPosts": [
     {
+      "id": "26",
+      "slug": "keren-brown-tech-crisis-diversity",
+      "title": "Keren Brown-Tsamir in TheMarker: How Can Israel Limit the Damage of the Tech Crisis to Workforce Diversity?",
+      "excerpt": "The tech downturn hits juniors first — developers with little or no experience, and especially those from under-represented groups. In an op-ed for TheMarker, Keren Brown-Tsamir, a board member of the Tech-Career nonprofit, looks at what the crisis means for workforce diversity in Israeli tech, how low-code tools can shorten the path for juniors, and why this is exactly the time to hire them.",
+      "date": "January 4, 2023",
+      "author": "OneCode",
+      "categories": [
+        "News"
+      ],
+      "imageUrl": "images/blog/post26-tech-career.jpg",
+      "imageAlt": "Tech-Career students working together (image from the TheMarker article)",
+      "commentCount": 0,
+      "externalUrl": "https://www.themarker.com/labels/work2023/2023-01-04/ty-article-labels/00000185-7d7a-d9ca-adb5-fffb70ee0000",
+      "press": {
+        "source": "themarker",
+        "kind": "Op-ed by Keren Brown-Tsamir",
+        "language": "Hebrew"
+      },
+      "portrait": "images/press/portraits/keren-dots.jpg",
+      "archiveUrl": "press/keren-brown-tech-crisis-diversity/"
+    },
+    {
+      "id": "27",
+      "slug": "tech-career-diversity-panel",
+      "title": "Video: Keren Brown-Tsamir Moderates a Panel on Diversity in Tech at the Tech-Career Annual Conference",
+      "excerpt": "At the annual conference of Tech-Career — the nonprofit that trains young Ethiopian-Israelis for careers in high-tech — Keren Brown-Tsamir, a member of its board, moderated a panel on diversity, inclusion and equality in the tech industry. The event was held at Google for Startups together with Ibex Investors, with speakers from leading tech companies and Tech-Career graduates.",
+      "date": "December 22, 2022",
+      "author": "OneCode",
+      "categories": [
+        "News"
+      ],
+      "imageUrl": "images/press/videos/tech-career-panel.jpg",
+      "imageAlt": "The Tech-Career conference panel on stage at Google for Startups",
+      "commentCount": 0,
+      "externalUrl": "https://www.youtube.com/watch?v=AQwKJAYIUxc",
+      "press": {
+        "source": "youtube",
+        "kind": "Panel moderated by Keren Brown-Tsamir"
+      },
+      "video": {
+        "youtubeId": "AQwKJAYIUxc",
+        "duration": "27:35"
+      }
+    },
+    {
+      "id": "28",
+      "slug": "new-era-ecommerce-video",
+      "title": "Video: A New Era in E-Commerce — a Talk by Keren Brown-Tsamir",
+      "excerpt": "Most online stores today look alike and feel like a sales warehouse. In this talk, Keren Brown-Tsamir, CEO of OneCode, offers a glimpse of the new era of e-commerce that the next generation of shoppers expects.",
+      "date": "August 25, 2015",
+      "author": "OneCode",
+      "categories": [
+        "News"
+      ],
+      "imageUrl": "images/press/videos/new-era-ecommerce.jpg",
+      "imageAlt": "Keren Brown-Tsamir speaking at a podium",
+      "commentCount": 0,
+      "externalUrl": "https://www.youtube.com/watch?v=GdcudhDkHxg",
+      "press": {
+        "source": "youtube",
+        "kind": "Talk by Keren Brown-Tsamir",
+        "language": "Hebrew"
+      },
+      "video": {
+        "youtubeId": "GdcudhDkHxg",
+        "duration": "9:08"
+      }
+    },
+    {
       "id": "20",
       "slug": "keren-brown-innovation-crisis-reserves",
       "title": "Keren Brown-Tsamir on Innovation and Creativity in the Startup World: How Crises and Military Reserve Duty Spark Invention",
       "excerpt": "In an era of constant change, startups find themselves in a never-ending race to reinvent themselves. The competitive business reality demands creative thinking. Ironically, extended military reserve service — often viewed as a burden — can be fertile ground for developing creative thinking and driving innovation and entrepreneurship.",
       "date": "January 7, 2025",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "News"
       ],
-      "imageUrl": "images/blog/post20.webp",
+      "imageUrl": "images/blog/post20-cover.jpg",
       "commentCount": 0,
-      "externalUrl": "https://www.themarker.com/labels/innovation/2025-01-07/ty-article-labels/00000194-1c53-db03-a1f6-1c5b01a70000"
+      "externalUrl": "https://www.themarker.com/labels/innovation/2025-01-07/ty-article-labels/00000194-1c53-db03-a1f6-1c5b01a70000",
+      "press": {
+        "source": "themarker",
+        "kind": "Op-ed by Keren Brown-Tsamir",
+        "language": "Hebrew"
+      },
+      "archiveUrl": "press/keren-brown-innovation-crisis-reserves/",
+      "imageAlt": "Keren Brown-Tsamir (photo from the article) next to the headline of her op-ed in TheMarker",
+      "imageCredit": "Photo and headline from the op-ed in TheMarker Labels",
+      "coverShowsSource": true
     },
     {
       "id": "21",
       "slug": "keren-brown-work-smarter-israel-hayom",
       "title": "Keren Brown-Tsamir in an Israel Hayom Interview: \"Work Smarter, Not Harder\"",
-      "excerpt": "The AI revolution and new trends in the world of work are creating dramatic changes. Attorney Keren Brown-Tsamir, who mentors startups in their founding and growth stages and helps employers recruit and motivate employees in a smart and flexible way adapted to changing times: \"You need to see the artificial intelligence revolution as an opportunity, not a threat, and get to know the advanced tools that significantly improve the way we work.\"",
+      "excerpt": "The AI revolution and new trends in the world of work are creating dramatic changes. Attorney Keren Brown-Tsamir, who mentors startups in their founding and growth stages and helps employers recruit and motivate employees in a smart and flexible way adapted to changing times, says: \"You need to see the artificial intelligence revolution as an opportunity, not a threat, and get to know the advanced tools that significantly improve the way we work.\"",
       "date": "September 11, 2023",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "News"
       ],
       "imageUrl": "images/blog/post21.webp",
       "commentCount": 0,
-      "externalUrl": "https://www.israelhayom.co.il/you-may-find-interesting/article/14596578"
+      "externalUrl": "https://www.israelhayom.co.il/you-may-find-interesting/article/14596578",
+      "press": {
+        "source": "israelhayom",
+        "kind": "Interview with Keren Brown-Tsamir",
+        "language": "Hebrew"
+      },
+      "archiveUrl": "press/keren-brown-work-smarter-israel-hayom/"
     },
     {
       "id": "22",
@@ -212,14 +301,20 @@
       "title": "A Multidimensional Challenge: Fitting 3D Into a Web Page?",
       "excerpt": "An article by Ronen Tsamir, CTO of OneCode, on Point Cloud and the Potree library for displaying large-scale 3D on web pages.",
       "date": "May 30, 2018",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "News",
         "Articles"
       ],
       "imageUrl": "images/blog/post22.jpg",
       "commentCount": 0,
-      "externalUrl": "https://www.startisrael.co.il/article/1943"
+      "externalUrl": "https://www.startisrael.co.il/article/1943",
+      "press": {
+        "source": "startisrael",
+        "kind": "Guest article by Ronen Tsamir, CTO",
+        "language": "Hebrew"
+      },
+      "archiveUrl": "press/point-cloud-3d-web-challenge/"
     },
     {
       "id": "23",
@@ -227,7 +322,7 @@
       "title": "The Entrepreneur's Holy Grail (MVP) and How to Reach It",
       "excerpt": "An article by Keren Brown-Tsamir, founder and CEO of OneCode, on the critical importance of MVP along with several key tips for managing it effectively.",
       "date": "July 16, 2017",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "News",
         "Articles"
@@ -235,50 +330,70 @@
       "imageUrl": "images/blog/post23.webp",
       "imageCredit": "Photo credit: Whit Preston, Getty Images Israel",
       "commentCount": 0,
-      "externalUrl": "https://www.geektime.co.il/tips-for-mvp/"
+      "externalUrl": "https://www.geektime.co.il/tips-for-mvp/",
+      "press": {
+        "source": "geektime",
+        "kind": "Guest article by Keren Brown-Tsamir",
+        "language": "Hebrew"
+      },
+      "portrait": "images/press/portraits/keren-dots.jpg",
+      "archiveUrl": "press/mvp-holy-grail-tips/"
     },
     {
       "id": "24",
       "slug": "keren-zavit-keren-brown-startup-success",
-      "title": "\"A great idea, no matter how good, and even a solid execution of it, aren't always enough. A good advisor or the right partner can make all the difference for a venture's success\" — Keren Zavit with Keren Brown-Tsamir",
-      "excerpt": "Keren Brown-Tsamir is the founder and CEO of OneCode, a software house specializing in app development and 3D. An economist and attorney with an LLM from Bar-Ilan University, she is involved with numerous startups as an advisor and mentor — from the idea stage and proof of concept (POC) all the way through development — with the actual development carried out by her software house, OneCode.",
+      "title": "\"A great idea, no matter how good, and even a solid execution of it, aren't always enough. A good advisor or the right partner can make all the difference for a venture's success\" — Keren Zavit interviews Keren Brown-Tsamir",
+      "excerpt": "Keren Brown-Tsamir is the founder and CEO of OneCode, a software house specializing in app development and 3D. An economist and attorney with an LL.M. from Bar-Ilan University, she is involved with numerous startups as an advisor and mentor — from the idea stage and proof of concept (POC) all the way through development — with the actual development carried out by her software house, OneCode.",
       "date": "March 11, 2016",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "News",
         "Articles"
       ],
       "imageUrl": "images/blog/Article_1091_100320162202_1530653259.png",
       "commentCount": 0,
-      "externalUrl": "https://www.startisrael.co.il/article/1091/%22%D7%A8%D7%A2%D7%99%D7%95%D7%9F+%D7%98%D7%95%D7%91,+%D7%9B%D7%9B%D7%9C+%D7%A9%D7%99%D7%94%D7%99%D7%94,+%D7%95%D7%90%D7%A4%D7%99%D7%9C%D7%95+%D7%99%D7%99%D7%A9%D7%95%D7%9D+%D7%98%D7%95%D7%91+%D7%A9%D7%9C%D7%95+%D7%9C%D7%90+%D7%AA%D7%9E%D7%99%D7%93+%D7%9E%D7%A1%D7%A4%D7%99%D7%A7%D7%99%D7%9D.+%D7%99%D7%95%D7%A2%D7%A5+%D7%98%D7%95%D7%91+%D7%90%D7%95+%D7%A9%D7%95%D7%AA%D7%A3+%D7%A0%D7%9B%D7%95%D7%9F+%D7%99%D7%9B%D7%95%D7%9C%D7%99%D7%9D+%D7%9C%D7%94%D7%A9%D7%A4%D7%99%D7%A2+%D7%9E%D7%90%D7%95%D7%93+%D7%A2%D7%9C+%D7%94%D7%A6%D7%9C%D7%97%D7%AA+%D7%94%D7%9E%D7%99%D7%96%D7%9D%22+%D7%A7%D7%A8%D7%9F+%D7%96%D7%95%D7%95%D7%99%D7%AA+%D7%A2%D7%9D+%D7%A7%D7%A8%D7%9F+%D7%91%D7%A8%D7%90%D7%95%D7%9F+%D7%A6%D7%9E%D7%99%D7%A8"
+      "externalUrl": "https://www.startisrael.co.il/article/1091/%22%D7%A8%D7%A2%D7%99%D7%95%D7%9F+%D7%98%D7%95%D7%91,+%D7%9B%D7%9B%D7%9C+%D7%A9%D7%99%D7%94%D7%99%D7%94,+%D7%95%D7%90%D7%A4%D7%99%D7%9C%D7%95+%D7%99%D7%99%D7%A9%D7%95%D7%9D+%D7%98%D7%95%D7%91+%D7%A9%D7%9C%D7%95+%D7%9C%D7%90+%D7%AA%D7%9E%D7%99%D7%93+%D7%9E%D7%A1%D7%A4%D7%99%D7%A7%D7%99%D7%9D.+%D7%99%D7%95%D7%A2%D7%A5+%D7%98%D7%95%D7%91+%D7%90%D7%95+%D7%A9%D7%95%D7%AA%D7%A3+%D7%A0%D7%9B%D7%95%D7%9F+%D7%99%D7%9B%D7%95%D7%9C%D7%99%D7%9D+%D7%9C%D7%94%D7%A9%D7%A4%D7%99%D7%A2+%D7%9E%D7%90%D7%95%D7%93+%D7%A2%D7%9C+%D7%94%D7%A6%D7%9C%D7%97%D7%AA+%D7%94%D7%9E%D7%99%D7%96%D7%9D%22+%D7%A7%D7%A8%D7%9F+%D7%96%D7%95%D7%95%D7%99%D7%AA+%D7%A2%D7%9D+%D7%A7%D7%A8%D7%9F+%D7%91%D7%A8%D7%90%D7%95%D7%9F+%D7%A6%D7%9E%D7%99%D7%A8",
+      "press": {
+        "source": "startisrael",
+        "kind": "Interview with Keren Brown-Tsamir",
+        "language": "Hebrew"
+      },
+      "archiveUrl": "press/keren-zavit-keren-brown-startup-success/"
     },
     {
       "id": "25",
       "slug": "flash-to-html5-how-to",
       "title": "From Flash to HTML5 – How to Do It Right?",
-      "excerpt": "Ronen Tsamir, CTO, presents in a guest article written for Passover how to migrate from Flash apps to HTML5 without spending 40 years in the desert. Is it really time to make the switch, and how can you shorten the journey?",
+      "excerpt": "Ronen Tsamir, CTO, explains, in a Passover-themed guest article, how to migrate from Flash apps to HTML5 without spending 40 years in the desert. Is it really time to make the switch, and how can you shorten the journey?",
       "date": "March 31, 2015",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "News",
         "Articles"
       ],
       "imageUrl": "images/blog/post25.webp",
       "commentCount": 0,
-      "externalUrl": "http://www.geektime.co.il/how-to-convert-flash-to-html5/"
+      "externalUrl": "https://www.geektime.co.il/how-to-convert-flash-to-html5/",
+      "press": {
+        "source": "geektime",
+        "kind": "Guest article by Ronen Tsamir, CTO",
+        "language": "Hebrew"
+      },
+      "archiveUrl": "press/flash-to-html5-how-to/"
     },
     {
       "id": "1",
       "slug": "interview-with-keren-tzamir-brown",
-      "title": "Interview with Keren Tzamir Brown – A mentor for startups, an entrepreneur, and an activist for women in the Hi-Tech industry",
-      "excerpt": "Keren Brown Tsamir is a lawyer and economist specializing in accompanying start-ups in their preliminary stages. She helps entrepreneurs to change their thinking regarding employee management in the hybrid age, including recruiting, retaining, and managing employees in Israel, and opening…",
+      "title": "Interview with Keren Brown-Tsamir: A Mentor for Startups, an Entrepreneur, and an Advocate for Women in High-Tech",
+      "excerpt": "Keren Brown-Tsamir is an economist and attorney who mentors startups in their founding and early growth stages. She helps entrepreneurs rethink how work is managed in the hybrid era, including recruiting, retaining and managing employees in Israel and building development centers abroad.",
       "date": "March 29, 2022",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "News"
       ],
-      "imageUrl": "images/blog/post1.jpg",
-      "commentCount": 0
+      "imageUrl": "images/blog/post1-portrait.jpg",
+      "commentCount": 0,
+      "imageAlt": "Keren Brown-Tsamir"
     },
     {
       "id": "2",
@@ -286,28 +401,42 @@
       "title": "From Founding Startups to Founding Her Own — to Advancing Women in Tech: Meet Keren Brown-Tsamir",
       "excerpt": "Keren Brown-Tsamir is an economist and attorney who mentors startups in their early founding and growth stages. She helps them rethink workforce management in the hybrid era, including recruiting, retaining, and managing employees in Israel, and establishing development centers abroad. She is currently also leading a new startup she founded in the field of 3D real estate and the integration of real-world real estate in the metaverse. A special interview.",
       "date": "March 7, 2022",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "News"
       ],
-      "imageUrl": "images/blog/post2.jpg",
+      "imageUrl": "images/blog/post2-vr.jpg",
       "commentCount": 0,
-      "externalUrl": "https://www.themarker.com/labels/women-in-business/2022-03-07/ty-article-labels/0000017f-f88a-d318-afff-fbeb24300000"
+      "externalUrl": "https://www.themarker.com/labels/women-in-business/2022-03-07/ty-article-labels/0000017f-f88a-d318-afff-fbeb24300000",
+      "press": {
+        "source": "themarker",
+        "kind": "Interview with Keren Brown-Tsamir",
+        "language": "Hebrew"
+      },
+      "portrait": "images/press/portraits/keren-vr.jpg",
+      "archiveUrl": "press/from-startups-to-women-in-tech/",
+      "imageAlt": "A woman exploring virtual reality with a VR headset (image from the TheMarker article)"
     },
     {
       "id": "3",
       "slug": "keren-demarker-powerful-women-2021",
-      "title": "Keren Brown-Tsamir in TheMarker's Special Issue on Powerful Women of 2021",
-      "excerpt": "Navigating the New World of Startups<br>Attorney Keren Brown-Tsamir, who mentors startups in their early stages and builds combined teams in Israel and around the world, shares insights on shifts in the hi-tech employment landscape. As someone who transformed her own work style in the wake of COVID-19, she urges employers to recognize that the world of work has changed and to embrace hybrid and remote work arrangements, along with the necessary management adjustments.",
+      "title": "Keren Brown-Tsamir in TheMarker's Leadership 2021 Special Issue",
+      "excerpt": "Navigating the New World of Startups<br>Attorney Keren Brown-Tsamir, who mentors startups in their early stages and builds combined teams in Israel and around the world, shares insights on shifts in the high-tech employment landscape. As someone who transformed her own work style in the wake of COVID-19, she urges employers to recognize that the world of work has changed and to embrace hybrid and remote work arrangements, along with the necessary management adjustments.",
       "date": "March 9, 2021",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "News",
         "General"
       ],
       "imageUrl": "images/blog/post3.jpg",
       "commentCount": 0,
-      "externalUrl": "https://www.themarker.com/labels/leaders21/2021-03-09/ty-article-labels/0000017f-f88f-d2d5-a9ff-f88f26ea0000"
+      "externalUrl": "https://www.themarker.com/labels/leaders21/2021-03-09/ty-article-labels/0000017f-f88f-d2d5-a9ff-f88f26ea0000",
+      "press": {
+        "source": "themarker",
+        "kind": "Profile in the Leadership 2021 special issue",
+        "language": "Hebrew"
+      },
+      "archiveUrl": "press/keren-demarker-powerful-women-2021/"
     },
     {
       "id": "4",
@@ -315,7 +444,7 @@
       "title": "The Human in the App Wins – Lessons from Designing an Education App",
       "excerpt": "By: Tamar Konig, Product & Project Manager, OneCode. Lately, we have been seeing more entrepreneurs and organizations that are not tech-native by DNA who understand they need to make the leap to the digital world.",
       "date": "August 5, 2018",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "Articles"
       ],
@@ -329,7 +458,7 @@
       "title": "The Potree Library: The Key to Bringing Point Clouds to the Web for 3D Visualization",
       "excerpt": "The library that enables displaying point clouds in web applications, providing users with 3D views of large areas.",
       "date": "February 15, 2018",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "3D",
         "Articles"
@@ -342,9 +471,9 @@
       "id": "6",
       "slug": "virtual-exhibition-israeltech",
       "title": "IsraTech Virtual Exhibition, Built on OneCode Technology",
-      "excerpt": "A new 3D virtual exhibition from Medium has launched.",
+      "excerpt": "A new 3D virtual exhibition by our client Medium has launched.",
       "date": "November 16, 2017",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "HTML 5",
         "News"
@@ -359,7 +488,7 @@
       "title": "The MR Era – A Reality Check",
       "excerpt": "Now is the time for forward-thinking app developers and entrepreneurs to look beyond the smartphone screen.",
       "date": "October 15, 2017",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "News",
         "Articles"
@@ -374,12 +503,13 @@
       "title": "Chrome Killed Flash (or: The Illusion of Working Flash)",
       "excerpt": "Flash is out of Chrome 56! This should be the version that finally kills Flash on the web.",
       "date": "February 5, 2017",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "HTML 5"
       ],
       "imageUrl": "images/blog/post8.jpg",
-      "commentCount": 0
+      "commentCount": 0,
+      "archived": true
     },
     {
       "id": "9",
@@ -387,7 +517,7 @@
       "title": "Recommended Software Development Companies by Start Israel",
       "excerpt": "Software development is no simple business, especially when there are so many options on the market.",
       "date": "April 4, 2016",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "General",
         "Articles"
@@ -402,7 +532,7 @@
       "title": "Migrating a Flash App to HTML5 – Is It Time?",
       "excerpt": "Is it time to migrate your Flash application to HTML5?",
       "date": "January 31, 2016",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "HTML 5",
         "Articles"
@@ -418,7 +548,7 @@
       "title": "Wanted: Pioneers in the Fourth Dimension",
       "excerpt": "This is going to be the year of virtual worlds.",
       "date": "December 16, 2015",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "3D",
         "News",
@@ -432,9 +562,9 @@
       "id": "12",
       "slug": "giga-b-interview-3d-virtual-stores",
       "title": "Interview on Giga-B About 3D Virtual Stores",
-      "excerpt": "Following the launch of Trdishops – a platform for building 3D virtual stores.",
+      "excerpt": "Following the launch of Tridshops – a platform for building 3D virtual stores.",
       "date": "June 25, 2015",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "News",
         "General"
@@ -449,7 +579,7 @@
       "title": "Flash Developer Wanted",
       "excerpt": "Be part of the evolution…. OneCode is looking for Flash developers.",
       "date": "March 18, 2015",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "News",
         "Development Jobs",
@@ -465,7 +595,7 @@
       "title": "OneCode Brings the Multitasking Challenge to the Gaming World",
       "excerpt": "OneCode has completed development of a new game, VIVA DIAMONDS.",
       "date": "November 19, 2014",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "News"
       ],
@@ -479,7 +609,7 @@
       "title": "App Development with PhoneGap",
       "excerpt": "PhoneGap is an effective tool for converting HTML5 content into a native app.",
       "date": "December 17, 2013",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "Articles"
       ],
@@ -493,7 +623,7 @@
       "title": "30% Savings in Cross Platform Development",
       "excerpt": "Two-thirds of developers achieve time and cost savings of more than 30%.",
       "date": "October 21, 2013",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "News"
       ],
@@ -507,7 +637,7 @@
       "title": "Congratulations to Onavo – Will This Change the Local Market?",
       "excerpt": "Until this week, Israel was just a small, obscure dot on Facebook's map.",
       "date": "October 21, 2013",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "News",
         "Articles"
@@ -522,7 +652,7 @@
       "title": "From Online Stores to Virtual Malls",
       "excerpt": "Why did people abandon street-level stores and move to shopping malls?",
       "date": "October 21, 2013",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "3D",
         "Articles"
@@ -537,7 +667,7 @@
       "title": "HTML5 – One of the Top 10 Enterprise Computing Trends in 2014",
       "excerpt": "We are on the verge of a maturation phase for mobile as a platform for true personal computing.",
       "date": "October 21, 2013",
-      "author": "ONECODE",
+      "author": "OneCode",
       "categories": [
         "HTML 5",
         "Articles"
@@ -592,7 +722,7 @@
       "id": "5",
       "slug": "running-monkey",
       "title": "Running Monkey Game Development",
-      "description": "A RUNNER game engine that allows collecting falling items, accumulating points, and dodging obstacles.",
+      "description": "A runner-game engine that allows collecting falling items, accumulating points, and dodging obstacles.",
       "categories": [
         "Games"
       ],
@@ -608,17 +738,6 @@
         "Cross Platform"
       ],
       "imageUrl": "images/projects/plane.jpg"
-    },
-    {
-      "id": "7",
-      "slug": "dont-wake-papa-unity",
-      "title": "Unity Game Development: Don't Wake Papa",
-      "description": "Don't Wake Papa — development of a Unity-based game app for Android and iOS. The game challenges the player's reaction speed.",
-      "categories": [
-        "Games",
-        "UNITY"
-      ],
-      "imageUrl": "images/projects/papa.jpg"
     },
     {
       "id": "8",
@@ -648,7 +767,7 @@
       "id": "10",
       "slug": "virtual-exhibition-3d",
       "title": "Real-Time 3D Virtual Exhibition Development for Medium",
-      "description": "A 3D virtual exhibition — the first of its kind to run in any browser on any device with high performance, no plug-in installation required.",
+      "description": "A 3D virtual exhibition — one of the first of its kind to run in any browser on any device with high performance, no plug-in installation required.",
       "categories": [
         "3D",
         "Cross Platform"
@@ -668,13 +787,17 @@
     {
       "id": "12",
       "slug": "dont-wake-papa-mobile",
-      "title": "Don't Wake Papa Mobile Game Development",
-      "description": "A new game combining timing skills, quick reaction, focus, and competition. The goal is to not wake up Papa.",
+      "title": "Don't Wake Papa – Mobile Game (Unity)",
+      "description": "A game that combines timing, quick reactions, focus and competition: the goal is not to wake up Papa. Developed in Unity as a game app for Android and iOS that challenges the player's reaction speed.",
       "categories": [
+        "Games",
         "Applications",
-        "Games"
+        "Unity"
       ],
-      "imageUrl": "images/projects/papa-mobile.jpg"
+      "imageUrl": "images/projects/papa-mobile.jpg",
+      "gallery": [
+        "images/projects/papa.jpg"
+      ]
     },
     {
       "id": "13",
@@ -726,26 +849,28 @@
     "Cross Platform",
     "Games",
     "HTML5",
-    "UNITY"
+    "Unity"
   ],
   "teamMembers": [
     {
       "id": "1",
       "name": "Keren Brown-Tsamir",
       "role": "CEO",
-      "bio": "With the broad perspective of a CEO, the attention to detail of an attorney, and the multitasking skills of a mother of two — she leads the OneCode OneVision vision that has guided the company since its founding.",
+      "bio": "With the broad perspective of a CEO, the attention to detail of an attorney, and the multitasking skills of a mother of two, she has led OneCode's One Vision approach since the company's founding.",
       "email": "brownkeren@gmail.com",
       "linkedinUrl": "https://www.linkedin.com/in/keren-brown-tsamir-161aa44/",
-      "imageUrl": "images/team/keren.png"
+      "imageUrl": "images/team/keren.png",
+      "background": "Keren has a rich background in managing high-tech companies. She has extensive experience in creating new markets, growing market share in competitive markets and building differentiation, and a proven ability to identify the technologies that can move a company forward and to focus on high-value activities."
     },
     {
       "id": "2",
       "name": "Ronen \"Ranger\" Tsamir",
       "role": "CTO",
       "bio": "Armed with a wide-angle view and a long-range scope, and after conducting a full terrain survey and choosing the tools that fit the project and business needs precisely — he guides projects safely to their destination.",
-      "email": "onen.tsamir@gmail.com",
+      "email": "ronen.tsamir@gmail.com",
       "linkedinUrl": "https://www.linkedin.com/in/ronentsamir/",
-      "imageUrl": "images/team/ronen.png"
+      "imageUrl": "images/team/ronen.png",
+      "background": "Ronen is an expert in developing rich 3D environments and multimedia engines. He has served as development manager and technical lead at several companies and startups, and as a consultant to companies such as Revolver and Playtika. He led the development of 3D engines that integrate into Adobe software."
     }
   ],
   "categories": [
@@ -773,5 +898,37 @@
       "name": "Development Jobs",
       "slug": "dev-jobs"
     }
-  ]
+  ],
+  "pressSources": {
+    "themarker": {
+      "name": "TheMarker",
+      "logo": "images/press/logos/themarker.svg",
+      "url": "https://www.themarker.com/",
+      "about": "Israel's leading business daily, part of the Haaretz group"
+    },
+    "israelhayom": {
+      "name": "Israel Hayom",
+      "logo": null,
+      "url": "https://www.israelhayom.co.il/",
+      "about": "Israel's most widely read daily newspaper"
+    },
+    "geektime": {
+      "name": "Geektime",
+      "logo": "images/press/logos/geektime.svg",
+      "url": "https://www.geektime.co.il/",
+      "about": "Israel's leading tech and startup news site"
+    },
+    "startisrael": {
+      "name": "Start Israel",
+      "logo": "images/press/logos/startisrael.png",
+      "logoDark": true,
+      "url": "https://www.startisrael.co.il/",
+      "about": "Israeli startup and entrepreneurship magazine"
+    },
+    "youtube": {
+      "name": "YouTube",
+      "logo": "images/press/logos/youtube.svg",
+      "url": "https://www.youtube.com/"
+    }
+  }
 }

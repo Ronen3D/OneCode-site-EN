@@ -205,3 +205,32 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* ===== Home page: technology block below the clients ===== */
+.home-intro .tech-logos-row {
+  margin-bottom: 10px;
+}
+
+.home-tech {
+  padding-top: 20px;
+}
+
+.home-specs-section {
+  padding: 10px 0 30px;
+}
+
+.home-specs-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.home-specs-section .spec-card {
+  width: 50%;
+}
+
+@media (max-width: 767px) {
+  .home-specs-section .spec-card {
+    width: 100%;
+  }
+}

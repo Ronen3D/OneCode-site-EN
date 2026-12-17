@@ -1,0 +1,31 @@
+{
+  "h1": "אתגר רחב ממדים: לדחוס תלת ממד לעמוד אינטרנט?",
+  "ogImage": "https://c--193bd644-98a3-4230-a313-b15d3995587e-prod.lovable.cloud/storage/v1/object/public/article-images/82/82093e6306e6bb1eb95cb7685f1d362d0479a1a360b29f505290b843e0a2bcd0.jpg",
+  "description": "אתגר רחב ממדים: לדחוס תלת ממד לעמוד אינטרנט?",
+  "published": "2018-05-30T04:00:00.000Z",
+  "bodyChars": 100,
+  "blocks": [
+    {
+      "type": "p",
+      "text": "מתכננים לפתח מערכות עם תלת ממד עשיר ומדויק? הכירו את האתגר הגדול בתחום ואת הפתרון החכם שיצרו עבורכם."
+    },
+    {
+      "type": "img",
+      "src": "https://c--193bd644-98a3-4230-a313-b15d3995587e-prod.lovable.cloud/storage/v1/object/public/article-images/82/82093e6306e6bb1eb95cb7685f1d362d0479a1a360b29f505290b843e0a2bcd0.jpg",
+      "alt": "אתגר רחב ממדים: לדחוס תלת ממד לעמוד אינטרנט?",
+      "w": 630,
+      "h": 300,
+      "caption": "",
+      "local": "images/img1.jpg"
+    },
+    {
+      "type": "li",
+      "text": "מדור טכנולוגי"
+    },
+    {
+      "type": "li",
+      "text": "טכנולוגי"
+    }
+  ],
+  "ogLocal": "images/og-image.jpg"
+}

@@ -196,7 +196,8 @@
   z-index: 100;
 }
 
-.nav-item-dropdown:hover .nav-dropdown {
+.nav-item-dropdown:hover .nav-dropdown,
+.nav-item-dropdown:focus-within .nav-dropdown {
   display: block;
 }
 

@@ -140,3 +140,11 @@
     grid-template-columns: 1fr;
   }
 }
+
+.team-card-body .team-background {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #eee;
+  font-size: 13px;
+  color: #777;
+}
